@@ -56,3 +56,11 @@ figcaption { font-size: 12px; color: var(--muted); padding-top: 6px; }
 .ig-footer { max-width: 900px; margin: 96px auto 0; padding: 0 0 96px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; }
 .ig-footer .meta { display: flex; flex-wrap: wrap; gap: 24px; border-top: 1px solid #E7E1DA; padding-top: 16px; font-size: 12px; line-height: 19.2px; color: #8A8A94; }
 @media (max-width: 940px) { .ig-footer { margin-left: 16px; margin-right: 16px; } .band .mark { right: 16px; } }
+
+.products-sec { border-top: 0; margin-top: 24px; padding-top: 24px; }
+.products-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; max-width: 760px; }
+.prod { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--ink); }
+.prod img { width: 100%; aspect-ratio: 1/1; object-fit: cover; background: #EEEBE5; border: 1px solid var(--line); }
+.prod .pname { font: 400 20px/1.2 var(--serif); margin-top: 6px; }
+.prod .pmeta { font-size: 12px; color: var(--muted); }
+.prod:hover .pname { text-decoration: underline; }
