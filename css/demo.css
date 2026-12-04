@@ -4,11 +4,6 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
-.band { background: var(--band); color: #fff; }
-.band-inner { max-width: 1080px; margin: 0 auto; padding: 22px 24px; display: flex; gap: 14px; align-items: baseline; }
-.logo { font: 600 18px var(--sans); letter-spacing: -0.01em; }
-.x { opacity: .5; }
-.brand { font: italic 400 22px var(--serif); }
 main { max-width: 1080px; margin: 0 auto; padding: 56px 24px 40px; }
 .kicker { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
 h1 { font: 400 clamp(38px, 6vw, 64px)/1.02 var(--serif); margin: 0 0 18px; max-width: 16ch; letter-spacing: -0.01em; }
@@ -42,8 +37,6 @@ figcaption { font-size: 12px; color: var(--muted); padding-top: 6px; }
 .guide { columns: 2; column-gap: 40px; padding-left: 18px; max-width: 900px; }
 .guide li { break-inside: avoid; margin-bottom: 8px; }
 .spec { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; display: inline-block; }
-footer { max-width: 1080px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
-.fine { font-size: 11px; }
 .zoom { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: grid; place-items: center; z-index: 10; cursor: zoom-out; }
 .zoom[hidden] { display: none; }
 .zoom img { max-width: 94vw; max-height: 94vh; }
@@ -55,3 +48,11 @@ footer { max-width: 1080px; margin: 0 auto; padding: 24px; border-top: 1px solid
 .evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
 .evidence img { width: 100%; height: 220px; object-fit: cover; object-position: top; display: block; border: 1px solid var(--line); cursor: zoom-in; }
 .compares > figure, .insitu > figure { max-width: 380px; }
+
+/* Ideogram demo header + footer (matched to demo.ideogram.ai) */
+.band { position: relative; height: 190px; background: #FFF9F4; overflow: hidden; }
+.band .tex { display: block; width: 100%; height: 190px; object-fit: cover; object-position: 50% 50%; }
+.band .mark { position: absolute; top: 28px; right: 40px; height: 30px; width: auto; }
+.ig-footer { max-width: 900px; margin: 96px auto 0; padding: 0 0 96px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; }
+.ig-footer .meta { display: flex; flex-wrap: wrap; gap: 24px; border-top: 1px solid #E7E1DA; padding-top: 16px; font-size: 12px; line-height: 19.2px; color: #8A8A94; }
+@media (max-width: 940px) { .ig-footer { margin-left: 16px; margin-right: 16px; } .band .mark { right: 16px; } }
