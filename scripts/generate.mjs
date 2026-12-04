@@ -8,6 +8,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 
+// Optional .env in the repo root: IDEOGRAM_API_KEY=...
+try {
+  const envFile = new URL('../.env', import.meta.url);
+  for (const line of fs.readFileSync(envFile, 'utf8').split('\n')) {
+    const mm = line.match(/^\s*([A-Z_]+)\s*=\s*(.*)\s*$/);
+    if (mm && !process.env[mm[1]]) process.env[mm[1]] = mm[2].replace(/^["']|["']$/g, '');
+  }
+} catch (_) { /* no .env */ }
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map(a => a.trim().split(/\s+/)));
 const KEY = process.env.IDEOGRAM_API_KEY;
 if (!KEY) { console.error('Set IDEOGRAM_API_KEY first.'); process.exit(1); }
