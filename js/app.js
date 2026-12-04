@@ -222,14 +222,17 @@
   }
   async function applyMask() {
     if (MaskEditor.isEmpty()) return toast('Paint over the area to replace first.', true);
+    const p = state.products[$('maskProduct').value];
+    if (productKind(p) === 'bag' && MaskEditor.coverage() < 0.03) return toast('Paint a bigger area: cover the old bag plus room for the full ' + p.name + ' at real size (handles included).', true);
     const btn = $('maskApply'); busy(btn, true, 'Editing…');
     try {
-      const p = state.products[$('maskProduct').value];
       const useRef = $('maskUseRef').checked && p.blob;
       const res = await IdeogramAPI.edit({
-        image: await blobFor(maskTarget), mask: await MaskEditor.exportMask(), prompt: $('maskPrompt').value,
-        rendering_speed: speed(), style_type: 'AUTO', num_images: 1,
-        style_reference_images: useRef ? [p.blob] : [],
+        image: await blobFor(maskTarget),
+        mask: await MaskEditor.exportMask({ pad: 24, invert: $('maskInvert').checked }),
+        prompt: $('maskPrompt').value,
+        rendering_speed: 'QUALITY', style_type: 'AUTO', num_images: 1,
+        product_refs: useRef ? [p.blob] : [], style_reference_images: [],
       });
       const r = await toResult(res.data[0], { type: maskTarget.type, label: maskTarget.label + ' · ' + p.name + ' fixed', edited: true, before: fileName(maskTarget), setting: maskTarget.setting });
       if (!state.shots.includes(maskTarget)) state.shots.push(maskTarget);

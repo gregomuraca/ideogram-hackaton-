@@ -62,8 +62,10 @@ window.IdeogramAPI = (() => {
     return post('/v1/ideogram-v3/generate', f);
   }
 
+  // Product fixes always go through 4.6: it is the only endpoint that takes the product photo as an
+  // object reference (v3 edit only accepts style references, which copy the look, not the bag).
   async function edit(o) {
-    if (model() === '4.6') return call46(o, { image: o.image, mask: o.mask });
+    if (model() === '4.6' || (o.product_refs || []).length) return call46(o, { image: o.image, mask: o.mask });
     const f = new FormData();
     f.append('image', o.image, 'image.png');
     f.append('mask', o.mask, 'mask.png');

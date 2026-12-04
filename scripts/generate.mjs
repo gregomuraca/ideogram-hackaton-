@@ -56,6 +56,8 @@ async function generate46({ prompt, aspect, characterRef }) {
     styleRefs.slice(0, 2).forEach((b, i) => f.append('images', b, `style${i}.jpg`));
     f.append('size', SIZES[aspect] || 'auto');
   } else {
+    productRefs.forEach((b, i) => f.append('images', b, `product${i}.jpg`));
+    styleRefs.slice(0, 2).forEach((b, i) => f.append('images', b, `style${i}.jpg`));
     f.append('size', SIZES[aspect] || 'auto');
   }
   const r = await fetch('https://api.ideogram.ai/v2/image/generate/ideogram-4-6', { method: 'POST', headers: { 'Api-Key': KEY }, body: f });
@@ -91,7 +93,7 @@ async function generate3({ prompt, aspect, characterRef }) {
   return { blob: new Blob([await img.arrayBuffer()], { type: 'image/png' }), seed: d.seed };
 }
 
-const manifest = { model: MODEL === '4.6' ? 'ideogram-4.6' : 'ideogram-3', brand: brandKey, created: new Date().toISOString(), seed, speed, setting, images: [] };
+const manifest = { model: MODEL_VERSION === '4.6' ? 'ideogram-4.6' : 'ideogram-3', brand: brandKey, created: new Date().toISOString(), seed, speed, setting, images: [] };
 async function save(type, label, res, extra = {}) {
   const file = `${brandKey}_${type}.png`;
   fs.writeFileSync(path.join(OUT, file), Buffer.from(await res.blob.arrayBuffer()));
