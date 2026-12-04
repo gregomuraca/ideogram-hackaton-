@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reformation Imagery Pilot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<header class="band">
+  <div class="band-inner">
+    <span class="logo">Ideogram</span>
+    <span class="x">×</span>
+    <span class="brand">Reformation</span>
+  </div>
+</header>
+
+<main>
+  <p class="kicker">Product imagery pilot · Prepared for Reformation · December 2026</p>
+  <h1>Store-ready model imagery, straight from the brand guide.</h1>
+  <p class="intro">One brand profile, two real products, one repeatable recipe. Every image below was generated with Ideogram 3 from Reformation's own style rules, with the real product placed by masked edit. Drag the slider on a comparison to see the fix; click any image to zoom.</p>
+
+  <section>
+    <p class="label">01 · Cynthia High Rise Straight Long Jeans, Lanier + Camille Shoulder Bag</p>
+    <h2>A full product-page set from one cast model.</h2>
+    <p class="caption">Hero, waist-to-thigh crop, back and detail on Reformation's cool pale gray seamless, soft front-side key light, 4:5 vertical. Same woman in every frame through a character reference.</p>
+    <div class="pdp" id="pdp"></div>
+  </section>
+
+  <section>
+    <p class="label">02 · Product fidelity</p>
+    <h2>The real product, at real size.</h2>
+    <p class="caption">Paint a mask over the garment or bag, and Ideogram's masked edit replaces it using the product packshot as reference. Color, hardware and scale are checked side by side with the product page.</p>
+    <div id="compares" class="compares"></div>
+  </section>
+
+  <section>
+    <p class="label">03 · In situ</p>
+    <h2>Same model, any Reformation setting.</h2>
+    <p class="caption">A warm plywood room with a blue patterned rug, the way Reformation shoots denim, or golden-hour LA streets. Candid, direct gaze, products still true to color.</p>
+    <div class="insitu" id="insitu"></div>
+  </section>
+
+  <section>
+    <p class="label">04 · What the agent learned</p>
+    <h2>Brand evidence, captured from the storefront.</h2>
+    <p class="caption">The style guide was extracted automatically from Reformation's public storefront: campaign, category pages, model direction and brand story. Every rule in the profile points back to this evidence.</p>
+    <div class="evidence">
+      <figure><img src="brand/asset_gallery/01_campaign_and_wordmark.png" alt="Campaign and wordmark" loading="lazy"><figcaption>Campaign and wordmark</figcaption></figure>
+      <figure><img src="brand/asset_gallery/02_jeans_category_and_commerce.png" alt="Jeans category" loading="lazy"><figcaption>Jeans category and commerce</figcaption></figure>
+      <figure><img src="brand/asset_gallery/03_model_direction_denim.png" alt="Model direction, denim" loading="lazy"><figcaption>Model direction: denim</figcaption></figure>
+      <figure><img src="brand/asset_gallery/04_model_direction_silk.png" alt="Model direction, silk" loading="lazy"><figcaption>Model direction: silk</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <p class="label">05 · The workflow</p>
+    <h2>Learn the brand once. Generate deterministically.</h2>
+    <ol class="flow">
+      <li><b>Learn.</b> The brand's site and campaigns become a structured brand profile: lighting, palette, framing, casting, poses, negative prompt, QA checklist.</li>
+      <li><b>Cast.</b> Four model options from the hero template. The chosen one becomes the character reference.</li>
+      <li><b>Shoot.</b> Every prompt is compiled from the profile with a fixed seed, fixed aspect ratio and brand style references. Same recipe in, same images out.</li>
+      <li><b>Fix.</b> Masked edit puts the exact product in place, using the packshot as reference.</li>
+      <li><b>QA and export.</b> Checklist from the brand profile, download the set, and save the recipe so anyone can re-run the shoot.</li>
+    </ol>
+    <p><a class="cta" href="index.html">Open Lookbook Studio →</a> <a class="cta ghost" href="brand/reformation-style-guide.md">Read the brand guide</a></p>
+  </section>
+
+  <section>
+    <p class="label">06 · Creative guidance</p>
+    <h2>What the profile enforces.</h2>
+    <ul class="guide" id="guide"></ul>
+    <p class="spec">Output: 4:5 vertical · Ideogram 3 · seed-locked recipe · sRGB PNG</p>
+  </section>
+</main>
+
+<footer>
+  <p>Ideogram hackathon · Prepared for Reformation</p>
+  <p class="fine">Concept work: images are AI-generated with Ideogram 3 and should be reviewed against the real product before publishing.</p>
+</footer>
+
+<div id="zoom" class="zoom" hidden><img alt=""></div>
+
+<script src="js/brands.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

@@ -26,10 +26,11 @@
     });
   }
 
+  let counter = 0;
   async function toResult(d, extra) {
-    let blob = null;
+    let blob = null; const n = ++counter;
     try { blob = await IdeogramAPI.download(d.url); } catch (e) { console.warn(e); }
-    return { ...extra, seed: d.seed, prompt: d.prompt, remote: d.url, blob, src: blob ? URL.createObjectURL(blob) : d.url };
+    return { ...extra, n, seed: d.seed, prompt: d.prompt, remote: d.url, blob, src: blob ? URL.createObjectURL(blob) : d.url };
   }
 
   function card(r, opts = {}) {
@@ -82,6 +83,10 @@
     $('setting').innerHTML = brand.settings.map(s => `<option>${s}</option>`).join('');
     $('shotList').innerHTML = Object.entries(brand.shots).map(([k, s]) =>
       `<label class="inline"><input type="checkbox" value="${k}" ${k !== 'back' ? 'checked' : ''}> ${s.label}</label>`).join('');
+    state.styleRefs = [];
+    (brand.styleRefs || []).forEach(async u => {
+      try { const r = await fetch(u); if (r.ok) { state.styleRefs.push(await r.blob()); renderRefs(); } } catch (_) { /* file:// — upload manually */ }
+    });
     $('qaList').innerHTML = brand.qa.map(q => `<li><label class="inline"><input type="checkbox"> ${q}</label></li>`).join('');
   }
 
@@ -149,7 +154,7 @@
           prompt: shotPrompt(k), negative_prompt: brand.negative, aspect_ratio: brand.shots[k].aspect,
           rendering_speed: speed(), style_type: 'REALISTIC', num_images: 1, seed: seedVal(), character_reference: ref, style_reference_images: state.styleRefs,
         });
-        const r = await toResult(res.data[0], { type: k, label: brand.shots[k].label });
+        const r = await toResult(res.data[0], { type: k, label: brand.shots[k].label, setting: k === 'insitu' ? $('setting').value : undefined });
         state.shots.push(r);
       } catch (e) { toast(brand.shots[k].label + ': ' + e.message, true); }
       placeholders[i].remove();
@@ -164,7 +169,7 @@
       ['×', () => { state.shots = state.shots.filter(s => s !== r); renderShots(); }],
     ] })));
   }
-  const fileName = (r, i = '') => `${state.brandKey}_${r.type}${r.edited ? '_edit' : ''}_${r.seed}${i}.png`;
+  const fileName = r => `${state.brandKey}_${r.type}_${r.n}${r.edited ? '_edit' : ''}.png`;
 
   // ---------- masked edit ----------
   let maskTarget = null;
@@ -190,7 +195,8 @@
         rendering_speed: speed(), style_type: 'REALISTIC', num_images: 1,
         style_reference_images: useRef ? [p.blob] : [],
       });
-      const r = await toResult(res.data[0], { type: maskTarget.type, label: maskTarget.label + ' · ' + p.name + ' fixed', edited: true });
+      const r = await toResult(res.data[0], { type: maskTarget.type, label: maskTarget.label + ' · ' + p.name + ' fixed', edited: true, before: fileName(maskTarget), setting: maskTarget.setting });
+      if (!state.shots.includes(maskTarget)) state.shots.push(maskTarget);
       state.shots.push(r); renderShots();
       $('maskModal').close();
       toast('Edit applied. Compare it with the product photo in QA.');
@@ -203,7 +209,13 @@
   async function downloadAll() {
     const all = state.shots.filter(r => r.blob);
     if (!all.length) return toast('No downloadable images yet.', true);
-    for (const [i, r] of all.entries()) { saveBlob(r.blob, fileName(r, '_' + i)); await new Promise(res => setTimeout(res, 300)); }
+    for (const [i, r] of all.entries()) { saveBlob(r.blob, fileName(r)); await new Promise(res => setTimeout(res, 300)); }
+  }
+  function demoManifest() {
+    const data = { brand: state.brandKey, created: new Date().toISOString(),
+      images: state.shots.filter(r => r.blob).map(r => ({ file: fileName(r), type: r.type, label: r.label, seed: r.seed, edited: !!r.edited, before: r.before, setting: r.setting })) };
+    saveBlob(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }), 'manifest.json');
+    toast('Put manifest.json and the downloaded images in outputs/, then open demo.html.');
   }
   function recipe() {
     const data = {
@@ -259,6 +271,7 @@
   $('btnShoot').onclick = shoot;
   $('btnDownloadAll').onclick = downloadAll;
   $('btnRecipe').onclick = recipe;
+  $('btnManifest').onclick = demoManifest;
   $('recipeIn').onchange = e => e.target.files[0] && loadRecipe(e.target.files[0]);
   $('maskProduct').onchange = updateMaskPrompt;
   $('maskBrush').oninput = e => MaskEditor.setBrush(e.target.value);
