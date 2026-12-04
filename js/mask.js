@@ -54,19 +54,38 @@ window.MaskEditor = (() => {
     return true;
   }
 
-  function exportMask() {
+  // Share of the image that is painted (0..1), used to warn about masks too small to hold the product.
+  function coverage() {
+    const d = octx.getImageData(0, 0, overlay.width, overlay.height).data;
+    let n = 0;
+    for (let i = 3; i < d.length; i += 4) if (d[i]) n++;
+    return n / (overlay.width * overlay.height);
+  }
+
+  // pad: grow the painted area by this many pixels so the whole object (and its edges/shadow) is regenerated.
+  // invert: white = edit instead of black, in case an endpoint uses the opposite convention.
+  function exportMask({ pad = 0, invert = false } = {}) {
     const c = document.createElement('canvas');
     c.width = overlay.width; c.height = overlay.height;
     const ctx = c.getContext('2d');
-    const src = octx.getImageData(0, 0, c.width, c.height);
+    const grown = document.createElement('canvas');
+    grown.width = c.width; grown.height = c.height;
+    const g = grown.getContext('2d');
+    g.drawImage(overlay, 0, 0);
+    for (let r = 4; r <= pad; r += 4) for (let a = 0; a < 16; a++) {
+      const t = a * Math.PI / 8;
+      g.drawImage(overlay, Math.round(Math.cos(t) * r), Math.round(Math.sin(t) * r));
+    }
+    const src = g.getImageData(0, 0, c.width, c.height);
     const out = ctx.createImageData(c.width, c.height);
     for (let i = 0; i < src.data.length; i += 4) {
-      const v = src.data[i + 3] > 0 ? 0 : 255;
+      const painted = src.data[i + 3] > 0;
+      const v = painted !== invert ? 0 : 255;
       out.data[i] = out.data[i + 1] = out.data[i + 2] = v; out.data[i + 3] = 255;
     }
     ctx.putImageData(out, 0, 0);
     return new Promise(r => c.toBlob(r, 'image/png'));
   }
 
-  return { open, setBrush, setErase, clear, isEmpty, exportMask };
+  return { open, setBrush, setErase, clear, isEmpty, coverage, exportMask };
 })();

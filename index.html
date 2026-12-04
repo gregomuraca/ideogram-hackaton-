@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=1796348177">
+<link rel="stylesheet" href="css/styles.css?v=1796400000">
 </head>
 <body>
 <div class="band" role="banner">
@@ -125,7 +125,7 @@
 
 <dialog id="maskModal">
   <div class="mask-head">
-    <strong>Fix product: paint over the area to replace</strong>
+    <strong>Fix product: paint generously over the wrong item and the space the real one needs</strong>
     <button id="maskClose" aria-label="Close">×</button>
   </div>
   <div id="maskStage" class="mask-stage"></div>
@@ -134,15 +134,16 @@
     <label>Brush <input id="maskBrush" type="range" min="10" max="160" value="60"></label>
     <label class="inline"><input id="maskErase" type="checkbox"> Erase</label>
     <label class="inline"><input id="maskUseRef" type="checkbox" checked> Use product photo as reference</label>
+    <label class="inline" title="Only if the edit changes everything except the painted area"><input id="maskInvert" type="checkbox"> Invert mask</label>
     <button id="maskClear">Clear</button>
     <button id="maskApply" class="primary">Apply edit</button>
   </div>
   <textarea id="maskPrompt" rows="3"></textarea>
 </dialog>
 
-<script src="js/brands.js?v=1796348177"></script>
-<script src="js/api.js?v=1796348177"></script>
-<script src="js/mask.js?v=1796348177"></script>
-<script src="js/app.js?v=1796348177"></script>
+<script src="js/brands.js?v=1796400000"></script>
+<script src="js/api.js?v=1796400000"></script>
+<script src="js/mask.js?v=1796400000"></script>
+<script src="js/app.js?v=1796400000"></script>
 </body>
 </html>
