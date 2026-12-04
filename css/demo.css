@@ -1,5 +1,5 @@
 :root {
-  --bg: #FAF9F6; --ink: #141414; --muted: #6E6A63; --line: #E4DFD6; --band: #141414; --accent: #295135;
+  --bg: #FFF9F5; --ink: #141414; --muted: #6E6A63; --line: #E4DFD6; --band: #141414; --accent: #295135;
   --serif: 'Cormorant Garamond', Georgia, serif; --sans: 'Work Sans', system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -50,7 +50,7 @@ figcaption { font-size: 12px; color: var(--muted); padding-top: 6px; }
 .compares > figure, .insitu > figure { max-width: 380px; }
 
 /* Ideogram demo header + footer (matched to demo.ideogram.ai) */
-.band { position: relative; height: 190px; background: #FFF9F4; overflow: hidden; }
+.band { position: relative; height: 190px; background: #FFF9F5; overflow: hidden; }
 .band .tex { display: block; width: 100%; height: 190px; object-fit: cover; object-position: 50% 50%; }
 .band .mark { position: absolute; top: 28px; right: 40px; height: 30px; width: auto; }
 .ig-footer { max-width: 900px; margin: 96px auto 0; padding: 0 0 96px; font-family: 'Geist', ui-sans-serif, system-ui, sans-serif; }
