@@ -308,5 +308,6 @@
   $('maskApply').onclick = applyMask;
   $('maskClose').onclick = () => $('maskModal').close();
   if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') $('apiBase').value = 'http://localhost:8787';
+  if (!['localhost', '127.0.0.1'].includes(location.hostname)) $('localBanner').hidden = false;
   loadBrand('reformation');
 })();
