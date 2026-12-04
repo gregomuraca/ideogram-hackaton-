@@ -1,7 +1,7 @@
 // UI wiring and state for Lookbook Studio.
 (() => {
   const $ = id => document.getElementById(id);
-  const state = { brandKey: 'reformation', products: [], cast: [], model: null, shots: [], styleRefs: [] };
+  const state = { brandKey: 'reformation', products: [], cast: [], model: null, sheet: null, shots: [], styleRefs: [] };
   let brand;
 
   // ---------- helpers ----------
@@ -131,7 +131,7 @@
     const grid = $('castGrid'); grid.innerHTML = '';
     state.cast.forEach(r => {
       const el = card(r, { buttons: [
-        [state.model === r ? 'Selected ✓' : 'Use this model', () => { state.model = r; renderCast(); toast(r.label + ' is now the character reference.'); }],
+        [state.model === r ? 'Selected ✓' : 'Use this model', () => { state.model = r; state.sheet = null; renderSheet(); renderCast(); toast(r.label + ' is now the character reference.'); }],
         ['Fix product', () => openMask(r)],
         ['Add to set', () => { state.shots.push({ ...r, type: 'hero', label: 'PDP hero (cast)' }); renderShots(); }],
       ] });
@@ -140,10 +140,37 @@
     });
   }
 
+  // ---------- character sheet ----------
+  async function makeSheet() {
+    if (!state.model) return toast('Pick a model first.', true);
+    let ref; try { ref = await blobFor(state.model); } catch (e) { return toast(e.message, true); }
+    const btn = $('btnSheet'); busy(btn, true);
+    $('sheetGrid').innerHTML = ''; $('sheetGrid').append(card({ loading: true, label: 'character sheet…' }));
+    try {
+      const [p1] = state.products;
+      const prompt = fill(brand.characterSheet, { MODEL: modelText(), TOP: $('mTop').value, P1: p1.desc, SHOES: $('mShoes').value });
+      const res = await IdeogramAPI.generate({ prompt, negative_prompt: brand.negative, aspect_ratio: '16x9', rendering_speed: speed(),
+        style_type: 'REALISTIC', num_images: 1, seed: seedVal(), character_reference: ref });
+      state.sheet = await toResult(res.data[0], { type: 'sheet', label: 'Character sheet' });
+      renderSheet(); toast('Character sheet is now the reference for every shot.');
+    } catch (e) { $('sheetGrid').innerHTML = ''; toast(e.message, true); }
+    busy(btn, false);
+  }
+  function renderSheet() {
+    $('sheetGrid').innerHTML = '';
+    if (!state.sheet) return;
+    $('sheetGrid').append(card(state.sheet, { buttons: [
+      ['Save', async () => saveBlob(await blobFor(state.sheet), state.brandKey + '_character_sheet.png')],
+      ['Don\'t use', () => { state.sheet = null; renderSheet(); toast('Shots will use the chosen model photo.'); }],
+    ] }));
+  }
+
   // ---------- shots ----------
   async function shoot() {
     if (!state.model) return toast('Pick a model in step 4 first.', true);
-    let ref; try { ref = await blobFor(state.model); } catch (e) { return toast(e.message, true); }
+    const refSrc = state.sheet || state.model;
+    let ref; try { ref = await blobFor(refSrc); } catch (e) { return toast(e.message, true); }
+    const prefix = state.sheet ? brand.sheetPrefix : '';
     const keys = [...$('shotList').querySelectorAll('input:checked')].map(i => i.value);
     if (!keys.length) return toast('Select at least one shot.', true);
     const btn = $('btnShoot'); busy(btn, true);
@@ -151,7 +178,7 @@
     await Promise.all(keys.map(async (k, i) => {
       try {
         const res = await IdeogramAPI.generate({
-          prompt: shotPrompt(k), negative_prompt: brand.negative, aspect_ratio: brand.shots[k].aspect,
+          prompt: prefix + shotPrompt(k), negative_prompt: brand.negative, aspect_ratio: brand.shots[k].aspect,
           rendering_speed: speed(), style_type: 'REALISTIC', num_images: 1, seed: seedVal(), character_reference: ref, style_reference_images: state.styleRefs,
         });
         const r = await toResult(res.data[0], { type: k, label: brand.shots[k].label, setting: k === 'insitu' ? $('setting').value : undefined });
@@ -222,7 +249,7 @@
       tool: 'Lookbook Studio', brand: state.brandKey, brandProfile: brand, model_version: 'ideogram-v3', rendering_speed: speed(), style_type: 'REALISTIC', styleReferenceCount: state.styleRefs.length, created: new Date().toISOString(),
       products: state.products.map(({ name, desc, url, kind }) => ({ name, desc, url, kind })),
       model: { age: $('mAge').value, ethnicity: $('mEthnicity').value, body: $('mBody').value, hair: $('mHair').value, top: $('mTop').value, shoes: $('mShoes').value },
-      seed: $('seed').value, chosenModelSeed: state.model && state.model.seed, setting: $('setting').value,
+      seed: $('seed').value, chosenModelSeed: state.model && state.model.seed, characterSheetSeed: state.sheet && state.sheet.seed, setting: $('setting').value,
       shots: state.shots.map(({ type, label, seed, prompt, edited }) => ({ type, label, seed, prompt, edited: !!edited })),
     };
     saveBlob(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }), `${state.brandKey}_recipe.json`);
@@ -269,6 +296,7 @@
   $('brandIn').onchange = e => e.target.files[0] && loadBrandFile(e.target.files[0]);
   $('btnBrandOut').onclick = () => saveBlob(new Blob([JSON.stringify({ key: state.brandKey, ...brand }, null, 2)], { type: 'application/json' }), `${state.brandKey}_brand-profile.json`);
   $('btnShoot').onclick = shoot;
+  $('btnSheet').onclick = makeSheet;
   $('btnDownloadAll').onclick = downloadAll;
   $('btnRecipe').onclick = recipe;
   $('btnManifest').onclick = demoManifest;
