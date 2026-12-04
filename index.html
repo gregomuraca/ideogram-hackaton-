@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookbook Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Lookbook Studio</h1>
+    <p class="sub">Brand style guide in, store-ready model photography out. Powered by Ideogram 3.</p>
+  </div>
+  <select id="brandSelect" aria-label="Brand"></select>
+</header>
+
+<main>
+  <!-- 1. Setup -->
+  <section class="step" id="s1">
+    <h2><span>1</span> Connect Ideogram</h2>
+    <div class="row">
+      <label>API key <input id="apiKey" type="password" autocomplete="off" placeholder="Paste your Ideogram API key"></label>
+      <label>API base <input id="apiBase" value="https://api.ideogram.ai" title="Use http://localhost:8787 with proxy/server.mjs if the browser blocks direct calls"></label>
+      <label>Quality
+        <select id="speed"><option>TURBO</option><option selected>DEFAULT</option><option>QUALITY</option><option>FLASH</option></select>
+      </label>
+    </div>
+    <p class="hint">Your key stays in this tab's memory only. It is never saved or sent anywhere except Ideogram. If calls fail with a CORS error, run <code>node proxy/server.mjs</code> and set API base to <code>http://localhost:8787</code>.</p>
+  </section>
+
+  <!-- 2. Brand -->
+  <section class="step" id="s2">
+    <h2><span>2</span> Brand style guide</h2>
+    <p class="tagline" id="brandTagline"></p>
+    <div class="brand-grid">
+      <div><h3>Mood</h3><div id="brandMood" class="chips"></div><h3>Palette</h3><div id="brandPalette" class="swatches"></div></div>
+      <dl id="brandRules" class="rules"></dl>
+    </div>
+    <h3>Brand style references</h3>
+    <p class="hint">Upload 1 to 3 real campaign or product-page photos from the brand. They are sent as Ideogram style references with every shot, so lighting and color stay on-brand.</p>
+    <div class="actions">
+      <label class="file">Add style reference photos <input id="styleRefIn" type="file" accept="image/*" multiple></label>
+      <div id="styleRefs" class="refs"></div>
+    </div>
+    <div class="actions">
+      <label class="file">Load brand profile (JSON) <input id="brandIn" type="file" accept="application/json"></label>
+      <button id="btnBrandOut">Export brand profile</button>
+    </div>
+    <p class="hint">A brand profile is the "learned" style: rules, templates, negative prompt, QA checklist. See <code>brand/HOW-TO-LEARN-A-BRAND.md</code> to make one for a new brand with Claude or Codex.</p>
+  </section>
+
+  <!-- 3. Products -->
+  <section class="step" id="s3">
+    <h2><span>3</span> Products (2)</h2>
+    <p class="hint">Upload each product's packshot from the product page (right-click the image, "Save image as"). It's used as a visual reference for the masked edits and for the side-by-side QA check.</p>
+    <div class="products" id="products"></div>
+  </section>
+
+  <!-- 4. Model -->
+  <section class="step" id="s4">
+    <h2><span>4</span> Cast the model</h2>
+    <div class="row">
+      <label>Age <input id="mAge"></label>
+      <label>Ethnicity <input id="mEthnicity"></label>
+      <label>Body <input id="mBody"></label>
+      <label>Hair color <input id="mHair"></label>
+      <label>Base top <input id="mTop"></label>
+      <label>Shoes <input id="mShoes"></label>
+    </div>
+    <div class="actions">
+      <button id="btnCast" class="primary">Generate 4 model options</button>
+      <label class="inline">Seed <input id="seed" value="20261203" size="10" title="Fixed seed = same inputs give the same images. Clear it for random."></label>
+    </div>
+    <p class="hint">Deterministic by default: fixed seed, fixed templates, fixed aspect ratio and style references. Same recipe in, same images out. Pick the one you like. She becomes the character reference, so the same woman appears in every shot.</p>
+    <div class="grid" id="castGrid"></div>
+  </section>
+
+  <!-- 5. Shots -->
+  <section class="step" id="s5">
+    <h2><span>5</span> Shoot the set</h2>
+    <div class="shots" id="shotList"></div>
+    <label>In-situ setting <select id="setting"></select></label>
+    <div class="actions"><button id="btnShoot" class="primary">Generate selected shots</button></div>
+    <div class="grid" id="shotGrid"></div>
+  </section>
+
+  <!-- 6. Export -->
+  <section class="step" id="s6">
+    <h2><span>6</span> QA and export</h2>
+    <ul id="qaList" class="qa"></ul>
+    <div class="actions">
+      <button id="btnDownloadAll">Download all images</button>
+      <button id="btnRecipe">Download recipe (JSON)</button>
+      <button id="btnManifest">Export demo manifest</button>
+      <a href="demo.html" class="file" style="text-decoration:none">Open demo page →</a>
+      <label class="file">Load recipe <input id="recipeIn" type="file" accept="application/json"></label>
+    </div>
+    <p class="hint">For the demo page: "Download all images" + "Export demo manifest", put them all in <code>outputs/</code>, push. The recipe saves brand, product text, casting, prompts and seeds, so anyone can re-run the same shoot.</p>
+  </section>
+</main>
+
+<div id="log" class="log" aria-live="polite"></div>
+
+<dialog id="maskModal">
+  <div class="mask-head">
+    <strong>Fix product: paint over the area to replace</strong>
+    <button id="maskClose" aria-label="Close">×</button>
+  </div>
+  <div id="maskStage" class="mask-stage"></div>
+  <div class="mask-tools">
+    <label>Replace with <select id="maskProduct"></select></label>
+    <label>Brush <input id="maskBrush" type="range" min="10" max="160" value="60"></label>
+    <label class="inline"><input id="maskErase" type="checkbox"> Erase</label>
+    <label class="inline"><input id="maskUseRef" type="checkbox" checked> Use product photo as reference</label>
+    <button id="maskClear">Clear</button>
+    <button id="maskApply" class="primary">Apply edit</button>
+  </div>
+  <textarea id="maskPrompt" rows="3"></textarea>
+</dialog>
+
+<script src="js/brands.js"></script>
+<script src="js/api.js"></script>
+<script src="js/mask.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

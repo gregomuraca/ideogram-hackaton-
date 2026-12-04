@@ -1,0 +1,57 @@
+:root {
+  --bg: #FAF9F6; --ink: #141414; --muted: #6E6A63; --line: #E4DFD6; --band: #141414; --accent: #295135;
+  --serif: 'Cormorant Garamond', Georgia, serif; --sans: 'Work Sans', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
+.band { background: var(--band); color: #fff; }
+.band-inner { max-width: 1080px; margin: 0 auto; padding: 22px 24px; display: flex; gap: 14px; align-items: baseline; }
+.logo { font: 600 18px var(--sans); letter-spacing: -0.01em; }
+.x { opacity: .5; }
+.brand { font: italic 400 22px var(--serif); }
+main { max-width: 1080px; margin: 0 auto; padding: 56px 24px 40px; }
+.kicker { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+h1 { font: 400 clamp(38px, 6vw, 64px)/1.02 var(--serif); margin: 0 0 18px; max-width: 16ch; letter-spacing: -0.01em; }
+.intro { max-width: 60ch; color: #333; font-size: 17px; }
+section { padding: 56px 0 8px; border-top: 1px solid var(--line); margin-top: 48px; }
+.label { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+h2 { font: 400 clamp(28px, 4vw, 40px)/1.1 var(--serif); margin: 0 0 10px; }
+.caption { color: var(--muted); max-width: 62ch; margin: 0 0 24px; }
+figure { margin: 0; }
+figure img, .ph { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; background: #EEEBE5; cursor: zoom-in; }
+.ph { display: grid; place-items: center; color: var(--muted); font-size: 13px; border: 1px dashed var(--line); cursor: default; }
+figcaption { font-size: 12px; color: var(--muted); padding-top: 6px; }
+.pdp { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: auto auto; gap: 12px; }
+.pdp figure:first-child { grid-row: span 2; }
+.insitu { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.compares { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.compare { position: relative; aspect-ratio: 4/5; overflow: hidden; background: #EEEBE5; margin-bottom: 30px; }
+.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare .after { position: absolute; inset: 0; }
+.compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+.compare .tag { position: absolute; top: 10px; font-size: 11px; background: rgba(255,255,255,.85); padding: 2px 8px; pointer-events: none; }
+.compare .l { left: 10px; } .compare .r { right: 10px; }
+.zbtn { position: absolute; bottom: 10px; right: 10px; z-index: 2; border: 0; background: rgba(255,255,255,.9); width: 32px; height: 32px; cursor: zoom-in; font-size: 16px; }
+.ccap { position: absolute; bottom: -28px; left: 0; font-size: 12px; color: var(--muted); margin: 0; }
+.compare { overflow: visible; } .compare > img, .compare .after { overflow: hidden; }
+.flow { padding-left: 20px; max-width: 66ch; }
+.flow li { margin-bottom: 10px; }
+.cta { display: inline-block; margin: 12px 10px 0 0; padding: 12px 20px; background: var(--ink); color: #fff; text-decoration: none; font-size: 14px; }
+.cta.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+.cta:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.guide { columns: 2; column-gap: 40px; padding-left: 18px; max-width: 900px; }
+.guide li { break-inside: avoid; margin-bottom: 8px; }
+.spec { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; display: inline-block; }
+footer { max-width: 1080px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.fine { font-size: 11px; }
+.zoom { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: grid; place-items: center; z-index: 10; cursor: zoom-out; }
+.zoom[hidden] { display: none; }
+.zoom img { max-width: 94vw; max-height: 94vh; }
+@media (max-width: 720px) {
+  .pdp { grid-template-columns: 1fr 1fr; }
+  .pdp figure:first-child { grid-column: span 2; grid-row: auto; }
+  .guide { columns: 1; }
+}
+.evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.evidence img { width: 100%; height: 220px; object-fit: cover; object-position: top; display: block; border: 1px solid var(--line); cursor: zoom-in; }
+.compares > figure, .insitu > figure { max-width: 380px; }
