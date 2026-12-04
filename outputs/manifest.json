@@ -1,0 +1,59 @@
+{
+  "brand": "reformation",
+  "created": "2026-12-04T01:09:19.801Z",
+  "seed": 20261203,
+  "speed": "DEFAULT",
+  "setting": "standing in a warm plywood-paneled room on a blue patterned rug, looking directly at the camera",
+  "images": [
+    {
+      "file": "reformation_cast.png",
+      "type": "cast",
+      "label": "Cast model",
+      "seed": 20261203,
+      "edited": false
+    },
+    {
+      "file": "reformation_sheet.png",
+      "type": "sheet",
+      "label": "Character sheet",
+      "seed": 20261203,
+      "edited": false
+    },
+    {
+      "file": "reformation_hero.png",
+      "type": "hero",
+      "label": "PDP hero, full length",
+      "seed": 20261203,
+      "edited": false
+    },
+    {
+      "file": "reformation_back.png",
+      "type": "back",
+      "label": "PDP back view",
+      "seed": 20261203,
+      "edited": false
+    },
+    {
+      "file": "reformation_detail.png",
+      "type": "detail",
+      "label": "Detail close-up",
+      "seed": 20261203,
+      "edited": false
+    },
+    {
+      "file": "reformation_insitu.png",
+      "type": "insitu",
+      "label": "In-situ campaign (bonus)",
+      "seed": 20261203,
+      "edited": false,
+      "setting": "standing in a warm plywood-paneled room on a blue patterned rug, looking directly at the camera"
+    },
+    {
+      "file": "reformation_threeq.png",
+      "type": "threeq",
+      "label": "PDP waist-to-thigh crop",
+      "seed": 20261203,
+      "edited": false
+    }
+  ]
+}
