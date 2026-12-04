@@ -1,0 +1,1538 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reformation style guide",
+  "description": "A public storefront audit of the visual system, composition, image-making and model direction. Read examples[0] for the complete populated guide.",
+  "examples": [
+    {
+      "brand": "Reformation",
+      "as_of_date": "2026-12-03",
+      "scope": "Public-facing evidence. Browser observations use the English Canada-market desktop storefront. Corporate evidence includes primary site pages, dated sustainability publications and SEC filings where cited.",
+      "visual_summary": [
+        {
+          "evidence_type": "inferred",
+          "finding": "Reformation pairs a strongly branded masthead and fashion-magazine photography with a subdued, legible commerce layer. The photograph supplies the color, material and attitude. The interface supplies a stable frame and clear buying actions.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA",
+            "ABOUT",
+            "SUST"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04",
+            "G05"
+          ]
+        }
+      ],
+      "wordmark_and_symbol": [
+        {
+          "evidence_type": "observed",
+          "finding": "The opening masthead uses a heavy, tight-set mixed-case Reformation wordmark, aligned flush left. It is black against white on the category and product pages and reversed white at the top of photographic heroes.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA",
+            "ABOUT",
+            "SUST"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04",
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "observed",
+          "finding": "The scrolled jeans page uses a small outlined interlocking symbol before the navigation. It functions as a compact brand signature where the oversized wordmark would consume browsing space.",
+          "source_ids": [
+            "JEANS",
+            "SUST"
+          ],
+          "asset_ids": [
+            "G02"
+          ]
+        },
+        {
+          "evidence_type": "measured",
+          "finding": "In the 1280 × 720 desktop CSS viewport, the content area was about 1265 CSS px wide after excluding the scrollbar. The opening wordmark visually spans roughly 600 CSS px and sits below the announcement and utility navigation.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04"
+          ]
+        },
+        {
+          "evidence_type": "scope_limit",
+          "finding": "Public captures establish visible forms and use cases. Official artwork geometry, minimum size, clear space, approved lockups and symbol construction require internal documentation.",
+          "source_ids": [
+            "HOME",
+            "JEANS"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02"
+          ]
+        }
+      ],
+      "palette": {
+        "computed_ui_colors": [
+          {
+            "role": "Primary type on white commerce surfaces",
+            "hex": "#000000",
+            "evidence_type": "measured",
+            "source_id": "JEANS"
+          },
+          {
+            "role": "Reversed hero display type and purchase-action text",
+            "hex": "#FFFFFF",
+            "evidence_type": "measured",
+            "source_id": "HOME"
+          }
+        ],
+        "photography_and_state_samples": [
+          {
+            "name": "Warm walnut",
+            "hex": "#CA9853",
+            "source_id": "HOME",
+            "asset_id": "G01",
+            "usage": "Wood backdrop in one seasonal editorial story"
+          },
+          {
+            "name": "Gold sequin highlight",
+            "hex": "#D7E8F8",
+            "source_id": "HOME",
+            "asset_id": "G01",
+            "usage": "Small reflective highlight in the campaign styling"
+          },
+          {
+            "name": "Burnside indigo",
+            "hex": "#17283A",
+            "source_id": "VAL",
+            "asset_id": "G03",
+            "usage": "Denim tone from the selected wash"
+          },
+          {
+            "name": "Warm neutral studio sweep",
+            "hex": "#BAADA5",
+            "source_id": "VAL",
+            "asset_id": "G03",
+            "usage": "Background from the Burnside product photograph"
+          },
+          {
+            "name": "Cool pale studio sweep",
+            "hex": "#E0E2DF",
+            "source_id": "OFELIA",
+            "asset_id": "G04",
+            "usage": "Background from the Ofelia product gallery"
+          },
+          {
+            "name": "Botanical green",
+            "hex": "#1C4120",
+            "source_id": "SUST",
+            "asset_id": "G05",
+            "usage": "Leaf macro in the sustainability hero"
+          }
+        ],
+        "interpretation": [
+          {
+            "evidence_type": "inferred",
+            "finding": "Treat seasonal wood, wine, indigo, olive, cream, metallics and botanical green as image-driven color. The repeated interface vocabulary uses black, white, gray and restrained lines. Screenshot swatches are individual JPEG pixel readings and may vary with crop, display or compression.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "VAL",
+              "OFELIA",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G03",
+              "G04",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Physical-looking color swatches group product variants. Ofelia separates core from seasonal variants and rings the selected swatch.",
+            "source_ids": [
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G04"
+            ]
+          }
+        ]
+      },
+      "typography": {
+        "computed_desktop_roles": [
+          {
+            "role": "Homepage hero headline",
+            "font_stack": [
+              "TimesNow",
+              "Times",
+              "serif"
+            ],
+            "font_size_css_px": 56,
+            "line_height_css_px": 72.8,
+            "font_weight": 400,
+            "source_id": "HOME",
+            "asset_id": "G01"
+          },
+          {
+            "role": "About hero headline",
+            "font_stack": [
+              "TimesNow",
+              "Times",
+              "serif"
+            ],
+            "font_size_css_px": 56,
+            "line_height_css_px": 72.8,
+            "font_weight": 400,
+            "source_id": "ABOUT",
+            "asset_id": "G05"
+          },
+          {
+            "role": "Jeans category heading",
+            "font_stack": [
+              "TimesNow",
+              "Times",
+              "serif"
+            ],
+            "font_size_css_px": 40,
+            "line_height_css_px": 52,
+            "font_weight": 400,
+            "source_id": "JEANS",
+            "asset_id": "G02"
+          },
+          {
+            "role": "Sustainability chapter subtitle",
+            "font_stack": [
+              "TimesNow",
+              "Times",
+              "serif"
+            ],
+            "font_size_css_px": 24,
+            "line_height_css_px": 31.2,
+            "font_weight": 400,
+            "source_id": "SUST",
+            "asset_id": "G05"
+          },
+          {
+            "role": "Primary navigation",
+            "font_stack": [
+              "Newtime R Book",
+              "Helvetica",
+              "Arial",
+              "sans-serif"
+            ],
+            "font_size_css_px": 16,
+            "line_height_css_px": 20.8,
+            "font_weight": 400,
+            "source_id": "JEANS",
+            "asset_id": "G02"
+          },
+          {
+            "role": "Jeans category description",
+            "font_stack": [
+              "Newtime R Book",
+              "Helvetica",
+              "Arial",
+              "sans-serif"
+            ],
+            "font_size_css_px": 16,
+            "line_height_css_px": 20.8,
+            "font_weight": 400,
+            "source_id": "JEANS",
+            "asset_id": "G02"
+          },
+          {
+            "role": "Homepage campaign text link",
+            "font_stack": [
+              "Newtime R",
+              "Helvetica",
+              "Arial",
+              "sans-serif"
+            ],
+            "font_size_css_px": 18,
+            "line_height_css_px": 23.4,
+            "font_weight": 400,
+            "source_id": "HOME",
+            "asset_id": "G01"
+          },
+          {
+            "role": "Ofelia product title",
+            "font_stack": [
+              "Newtime R Book",
+              "Helvetica",
+              "Arial",
+              "sans-serif"
+            ],
+            "font_size_css_px": 18,
+            "line_height_css_px": 23.4,
+            "font_weight": 400,
+            "source_id": "OFELIA",
+            "asset_id": "G04"
+          },
+          {
+            "role": "Ofelia size guide",
+            "font_stack": [
+              "Newtime R Book",
+              "Helvetica",
+              "Arial",
+              "sans-serif"
+            ],
+            "font_size_css_px": 14,
+            "line_height_css_px": 18.2,
+            "font_weight": 400,
+            "source_id": "OFELIA",
+            "asset_id": "G04"
+          },
+          {
+            "role": "Ofelia primary action label",
+            "font_stack": [
+              "Newtime R",
+              "Helvetica",
+              "Arial",
+              "sans-serif"
+            ],
+            "font_size_css_px": 16,
+            "line_height_css_px": 20.8,
+            "font_weight": 400,
+            "source_id": "OFELIA",
+            "asset_id": "G04"
+          }
+        ],
+        "hierarchy": [
+          {
+            "evidence_type": "observed",
+            "finding": "Sentence case is common in editorial headlines and title case in product names. Lowercase recurs in navigation, filters, commerce controls and utility prompts. The casual casing is selective.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "VAL",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Underlining distinguishes short text links in heroes, size guidance and About prose. Product prose stays compact and left-aligned, while the About body uses a narrow, centered reading column with a left-aligned text block.",
+            "source_ids": [
+              "HOME",
+              "OFELIA",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G01",
+              "G04",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "scope_limit",
+            "finding": "Font values come from sampled computed CSS stacks. Breakpoints, font licensing and the font or outlines used to construct the wordmark were outside the verified evidence.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "OFELIA",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G04",
+              "G05"
+            ]
+          }
+        ]
+      },
+      "layout_and_components": {
+        "desktop_measurements_css_px": {
+          "viewport_width": 1280,
+          "viewport_height": 720,
+          "hero_content_width": 1265,
+          "standard_category_inset": 24,
+          "jeans_category_columns": 6,
+          "jeans_category_tile_width_approx": 202,
+          "jeans_category_tile_height_approx": 269,
+          "home_category_columns": 4,
+          "home_category_tile_width_approx": 303,
+          "home_category_tile_height_approx": 404,
+          "jeans_product_grid_columns": 4,
+          "ofelia_gallery_columns": 2,
+          "ofelia_gallery_column_width_approx": 408,
+          "ofelia_gallery_image_height_approx": 544,
+          "single_carousel_image_width_approx": 600,
+          "single_carousel_image_height_approx": 800
+        },
+        "surface_patterns": [
+          {
+            "evidence_type": "observed",
+            "finding": "A thin black announcement strip runs above white navigation. Category links start at the left and underlined search, sustainability, account and bag form the utility group at the right. The announcement rotated among store discovery, Canadian shipping and the sustainability report.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "ABOUT",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The homepage opens with full-bleed photography and a left-anchored serif headline. Four inset category tiles follow. Additional campaign sections and product rows mix discovery with direct shopping.",
+            "source_ids": [
+              "HOME"
+            ],
+            "asset_ids": [
+              "G01"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The jeans page proceeds from category title and description to a six-tile style strip, then filters and sort, followed by a four-column grid. Its visible shortcuts foreground rise, leg profile and a fabric family. Lower in the page the filters persist above the grid.",
+            "source_ids": [
+              "JEANS"
+            ],
+            "asset_ids": [
+              "G02"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Jeans product tile metadata sits under the image in a shallow left-aligned stack. Hover can reveal a heart and a quick-add tray with size options. The equal-width, tightly separated portrait photos carry the grid.",
+            "source_ids": [
+              "JEANS"
+            ],
+            "asset_ids": [
+              "G02"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The sampled product pages use two desktop gallery treatments. Ofelia uses a two-column mosaic, while Val and Cynthia use single-image carousels beside purchase and fit content. The distinction coincided with different products and purchase states in this sample.",
+            "source_ids": [
+              "OFELIA",
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Ofelia’s buy block has a compact title and price, circular swatches, an underlined size link and selector, and a full-width black rectangular purchase button. Fine dividers organize the shipping messages. Val and Cynthia display a gray disabled action and plus/minus disclosure rows.",
+            "source_ids": [
+              "OFELIA",
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Sustainability uses full-bleed texture, centered text, numbered chapters, paired tiles, large metrics and further disclosures. The About page moves from a fashion hero to long-form prose and then mixes corporate links with merchandise.",
+            "source_ids": [
+              "SUST",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The page DOM exposes skip navigation, named navigation, labeled swatches, accordions, and descriptive image labels on the inspected product galleries. This sample records affordances and visible structure.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G02",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "scope_limit",
+            "finding": "Audited canvas is Canada-market English desktop. Responsive breakpoints, mobile states, focus behavior, motion timing and accessibility conformance remain unverified.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "OFELIA"
+            ],
+            "asset_ids": []
+          }
+        ]
+      },
+      "photography_and_art_direction": {
+        "campaign": [
+          {
+            "evidence_type": "observed",
+            "finding": "A wide homepage image fills the frame. The reclining model and gold mesh/sequin dress create a diagonal across warm plywood. The left side holds direct eye contact, the wordmark and the headline. Wood and blue patterned flooring repeat across category tiles.",
+            "source_ids": [
+              "HOME"
+            ],
+            "asset_ids": [
+              "G01"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The About campaign shows a centered, upright figure in green satin on a rocky shoreline, with front-lit highlights set against an almost black sea and an amber horizon. The open unlit area on the left supports white typography.",
+            "source_ids": [
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "The homepage reads warm, close and interior. The About image reads flash-like and nocturnal. Both show high-attention material highlights and restrained expression. Camera, modifiers, exposure and retouching are unknown.",
+            "source_ids": [
+              "HOME",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G01",
+              "G05"
+            ]
+          }
+        ],
+        "commerce": [
+          {
+            "evidence_type": "observed",
+            "finding": "Portrait images approximate 3:4. Category denim thumbnails consistently crop away the head while keeping shoes, waist and hem; the full product grid uses both face-inclusive and garment-led views.",
+            "source_ids": [
+              "JEANS",
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G02",
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Shoot environments vary with product and series: warm taupe for Val, pale cool gray for Cynthia and Ofelia, and some neutral studio cards with tinted floor or a burgundy rug on the jeans grid.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA",
+              "JEANS"
+            ],
+            "asset_ids": [
+              "G02",
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "There are at least two observed lighting looks: soft studio illumination that preserves wash and seam texture in denim, and a more direct key that produces defined wall shadows and glossy specular highlights on Ofelia. Neither implies a single lighting recipe across the site.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Styling carries a wardrobe point of view while serving the product: checked blazer, ivory blouse, dark bag and slim boots for Val; gray top and slender sandals for Cynthia; minimal metal accents and barely-there heels for Ofelia.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          }
+        ],
+        "sustainability": [
+          {
+            "evidence_type": "observed",
+            "finding": "The sustainability hero and chapter modules use grainy-looking macro textures, strong diagonals and close-up color fields. Image-led panels alternate with white copy or data sections, allowing a technical subject to retain an editorial scale.",
+            "source_ids": [
+              "SUST"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          }
+        ]
+      },
+      "model_direction": {
+        "sample_and_visible_presentation": [
+          {
+            "evidence_type": "observed",
+            "finding": "The sampled heroes and named product photographs show adults presented in womenswear. Visible styling spans long straight dark hair worn loose, center-parted or tucked back, slicked-back hair, tied or braided hair, and dark loose curls in the jeans grid. The group includes visibly different complexions and hair textures.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "VAL",
+              "OFELIA",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G03",
+              "G04",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The homepage face is close and frontal with visible eye definition, straight draped hair and a small earring. Val adds a saturated red lip and loose face-framing hair. Ofelia has a sleeker hair profile, restrained lip color and metallic wrist styling. The Cynthia lead image excludes the face.",
+            "source_ids": [
+              "HOME",
+              "VAL",
+              "OFELIA",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G01",
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Several named samples show slender silhouettes and elongated lines in the styling. Across the grid, pose variety and different proportions are easier to read from waist, hip and hem than from head crops.",
+            "source_ids": [
+              "JEANS",
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G02",
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "scope_limit",
+            "finding": "Appearance descriptions refer to the visible sample. Ethnicity, identity, age, undisclosed measurements and body-size distribution across campaigns cannot be determined from these frames. Product pages disclose measurements for individual presentations, while the size guide and extended-size category describe commercial fit coverage.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "VAL",
+              "CYNTHIA",
+              "OFELIA",
+              "FIT",
+              "EXTENDED"
+            ],
+            "asset_ids": []
+          }
+        ],
+        "pose_library": [
+          {
+            "evidence_type": "observed",
+            "finding": "Direct gaze with a closed, neutral expression recurs in the homepage and dress imagery. The home series also includes a standing side look, seated wide stance with hands at the waist, slightly turned close portrait and feet crossed or staggered. The jeans grid adds an off-camera gaze, a seated bent-knee pose and a posture with a hand in the front pocket.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Val is nearly frontal with a slight weight shift. One hand enters a front pocket and the other holds a bag low, leaving most of the rise visible. Legs are offset and the boots separate the wide hems.",
+            "source_ids": [
+              "VAL"
+            ],
+            "asset_ids": [
+              "G03"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Cynthia uses a waist-led crop with one hand at the front pocket and the other following the thigh. One leg bends outward and the other stays straighter, revealing the difference between waist, thigh fit and straight lower leg.",
+            "source_ids": [
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G03"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Ofelia uses upright, nearly square front stances with arms relaxed and a tighter front framing, followed by shoulder/profile detail and a three-quarter back view. The turn shows the thin straps, rear drape and slit.",
+            "source_ids": [
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The About subject faces the lens with arms down and a nearly square torso. The satin drape and pronounced highlights remain unobstructed. In the home hero, the reclining posture bends an arm along the torso and repeats the diagonal of the dress.",
+            "source_ids": [
+              "ABOUT",
+              "HOME"
+            ],
+            "asset_ids": [
+              "G01",
+              "G05"
+            ]
+          }
+        ],
+        "light_and_capture": [
+          {
+            "evidence_type": "inferred",
+            "finding": "Cynthia’s broad pale background, mild shadow gradients and visible blue denim grain suggest broad, diffused illumination. Val’s warm gray sweep and darker edges give the styled look more depth. The exact key direction, source size, lens and exposure remain unverified.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G03"
+            ]
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "Ofelia’s visible shadow falls to frame right in the tighter frontal examples, consistent with a direct, relatively small on- or near-axis light shifted to frame left. Front-biased light produces bright silk highlights beside dark, readable folds. The About frame has an even more pronounced front-lit subject-to-background separation.",
+            "source_ids": [
+              "OFELIA",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G04",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "For a similar shot brief, pair a legible full-length view with a fit-revealing middle crop and alternate angle. Preserve hems and straps in the wide frame, keep the waistband visible in the crop, and retain usable fabric texture and natural tonal variation.",
+            "source_ids": [
+              "JEANS",
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G02",
+              "G03",
+              "G04"
+            ]
+          }
+        ],
+        "fit_cases": [
+          {
+            "product": "Val 90s Mid Rise Wide Leg Jeans",
+            "colour": "Burnside",
+            "source_id": "VAL",
+            "asset_ids": [
+              "G03"
+            ],
+            "shown_size_us": "24",
+            "model_measurements_cm": {
+              "waist": 61,
+              "hips": 86.4
+            },
+            "garment_reference_size_us": "27",
+            "garment_measurements_cm": {
+              "inseam": 81.3,
+              "front_rise": 29.8,
+              "leg_opening_as_labeled": 52.1
+            },
+            "on_body": "The belt and pocket hand frame the waist. The dark rigid denim stays close to the hip before dropping into a roomy full-length wide leg, with subtle folds and a near-floor hem over boots.",
+            "company_fit_note": "Fitted at the hips with a deliberately slouchy natural waist, thighs and legs."
+          },
+          {
+            "product": "Cynthia High Rise Straight Long Jeans",
+            "colour": "Lanier",
+            "source_id": "CYNTHIA",
+            "asset_ids": [
+              "G03"
+            ],
+            "shown_size_us": "24",
+            "model_measurements_cm": {
+              "waist": 62.2,
+              "hips": 91.4
+            },
+            "garment_reference_size_us": "27",
+            "garment_measurements_cm": {
+              "inseam": 78.7,
+              "front_rise": 30.5,
+              "leg_opening_as_labeled": 39.4
+            },
+            "on_body": "High rise and visible fly anchor the crop. The more defined seat and thigh transition into a straight lower leg. The slightly longer hem breaks above slim heels.",
+            "company_fit_note": "Fitted across waist, hip and thigh with a straight leg. The site says the model sized up for a relaxed fit."
+          },
+          {
+            "product": "Ofelia Silk Dress",
+            "colour": "Emerald Tapestry",
+            "source_id": "OFELIA",
+            "asset_ids": [
+              "G04"
+            ],
+            "shown_size_us": "0",
+            "model_measurements_cm": {
+              "height": 175.3,
+              "waist": 59.7,
+              "hips": 86.4,
+              "bust": 80
+            },
+            "on_body": "The fine straps and straight neckline display the upper fit. Ruching pulls the eye to the waist while the fabric hangs loose below, following body and light in broad folds.",
+            "company_fit_note": "Relaxed throughout, with adjustable straps, a straight neckline, lined bodice and back slit."
+          }
+        ],
+        "fit_data_boundary": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "On the Canada-market pages, body measurements and garment reference measurements are separately disclosed. The two denim models wear US 24 while the posted garment dimensions refer to US 27. Product pages and the general fit guide frame exact dimensions as style-dependent.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA",
+              "FIT"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          }
+        ]
+      },
+      "asset_gallery": [
+        {
+          "asset_id": "G01",
+          "title": "Campaign and wordmark",
+          "filename": "asset_gallery/01_campaign_and_wordmark.png",
+          "panels": [
+            {
+              "label": "A · Homepage hero",
+              "source_id": "HOME",
+              "caption": "Large reversed wordmark, white serif headline and a short underlined link sit on the image. Warm wood and reflective gold sequins carry the color."
+            },
+            {
+              "label": "B · Four editorial category cards",
+              "source_id": "HOME",
+              "caption": "The plywood and blue rug carry through a standing profile, a seated pose, a closer portrait and a full-length stance."
+            }
+          ]
+        },
+        {
+          "asset_id": "G02",
+          "title": "Jeans category and commerce",
+          "filename": "asset_gallery/02_jeans_category_and_commerce.png",
+          "panels": [
+            {
+              "label": "A · Category navigation",
+              "source_id": "JEANS",
+              "caption": "Black wordmark on white. Six equal portrait crops prioritize waistband, leg shape and shoes. Filters sit below the editorial row."
+            },
+            {
+              "label": "B · Product grid and quick add",
+              "source_id": "JEANS",
+              "caption": "Four edge-to-edge cards, plain text below, small favorite heart and a size tray layered on a hovered tile."
+            }
+          ]
+        },
+        {
+          "asset_id": "G03",
+          "title": "Model direction · denim",
+          "filename": "asset_gallery/03_model_direction_denim.png",
+          "panels": [
+            {
+              "label": "A · Val upper pose",
+              "source_id": "VAL",
+              "caption": "Pocket hand, low-held bag, subtle angle through the shoulders, dark loose hair and red lip. Warm gray backdrop."
+            },
+            {
+              "label": "B · Cynthia waist and thigh",
+              "source_id": "CYNTHIA",
+              "caption": "Head intentionally outside the crop. One hand opens the pocket area, while a bent knee exposes the rise and contours."
+            },
+            {
+              "label": "C · Val hem and footwear",
+              "source_id": "VAL",
+              "caption": "Wide, full-length legs drop over pointed boots. The offset feet keep both hems readable."
+            },
+            {
+              "label": "D · Cynthia hem and fit disclosure",
+              "source_id": "CYNTHIA",
+              "caption": "Near-ankle break over slim black heels. The adjacent copy discloses that the model sized up for the photographed fit."
+            }
+          ]
+        },
+        {
+          "asset_id": "G04",
+          "title": "Model direction · silk",
+          "filename": "asset_gallery/04_model_direction_silk.png",
+          "panels": [
+            {
+              "label": "A · Full-length and near-front views",
+              "source_id": "OFELIA",
+              "caption": "Straight arms and direct gaze keep the neckline and waist readable. The second image reveals the charmeuse sheen and the defined cast shadow."
+            },
+            {
+              "label": "B · Surface detail and reverse angle",
+              "source_id": "OFELIA",
+              "caption": "The sequence moves from print and sheen to the turned torso, fine straps and visible back slit. Product controls remain in the right column."
+            }
+          ]
+        },
+        {
+          "asset_id": "G05",
+          "title": "Corporate story and sustainability",
+          "filename": "asset_gallery/05_corporate_story_and_sustainability.png",
+          "panels": [
+            {
+              "label": "A · About Ref hero",
+              "source_id": "ABOUT",
+              "caption": "A front-lit model in green satin stands against dark water and an orange dusk horizon. The company introduction uses the same white-over-image system."
+            },
+            {
+              "label": "B · Mission opening",
+              "source_id": "ABOUT",
+              "caption": "The first prose block moves to a narrow, centered serif column. An underlined link on the opening date leads to the brand history."
+            },
+            {
+              "label": "C · Sustainability hero",
+              "source_id": "SUST",
+              "caption": "Centered white serif copy sits on a dark leaf macro. The recurring line introduces sustainability with the brand’s familiar humor."
+            },
+            {
+              "label": "D · Chapter tiles",
+              "source_id": "SUST",
+              "caption": "Circularity and Transparency use white serif labels and large numerals on saturated macro images. A restrained divider separates the tiles."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "HOME",
+          "title": "Storefront homepage",
+          "url": "https://www.thereformation.com/"
+        },
+        {
+          "source_id": "JEANS",
+          "title": "Jeans category",
+          "url": "https://www.thereformation.com/jeans"
+        },
+        {
+          "source_id": "VAL",
+          "title": "Val 90s Mid Rise Wide Leg Jeans, Burnside",
+          "url": "https://www.thereformation.com/products/val-90s-mid-rise-wide-leg-jeans/1312840URN.html"
+        },
+        {
+          "source_id": "CYNTHIA",
+          "title": "Cynthia High Rise Straight Long Jeans, Lanier",
+          "url": "https://www.thereformation.com/products/cynthia-high-rise-straight-long-jeans/1307097IER.html?lang=en_CA"
+        },
+        {
+          "source_id": "OFELIA",
+          "title": "Ofelia Silk Dress, Emerald Tapestry",
+          "url": "https://www.thereformation.com/products/ofelia-silk-dress/1320564ETP.html?dwvar_1320564ETP_color=ETP"
+        },
+        {
+          "source_id": "FIT",
+          "title": "Size guide",
+          "url": "https://www.thereformation.com/fitting-and-sizes.html"
+        },
+        {
+          "source_id": "EXTENDED",
+          "title": "Extended sizes",
+          "url": "https://www.thereformation.com/clothing/extended-sizes"
+        },
+        {
+          "source_id": "ABOUT",
+          "title": "About Ref",
+          "url": "https://www.thereformation.com/sustainability/oh-hi.html"
+        },
+        {
+          "source_id": "SUST",
+          "title": "Sustainability at Ref",
+          "url": "https://www.thereformation.com/sustainability.html"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "assetId": {
+      "type": "string",
+      "pattern": "^G[0-9]{2}$"
+    },
+    "evidenceType": {
+      "enum": [
+        "observed",
+        "measured",
+        "company_stated",
+        "filed",
+        "inferred",
+        "derived_guidance",
+        "scope_limit"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "evidence_type",
+        "finding",
+        "source_ids",
+        "asset_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evidence_type": {
+          "$ref": "#/$defs/evidenceType"
+        },
+        "finding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "asset_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assetId"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "brand",
+    "as_of_date",
+    "scope",
+    "visual_summary",
+    "wordmark_and_symbol",
+    "palette",
+    "typography",
+    "layout_and_components",
+    "photography_and_art_direction",
+    "model_direction",
+    "asset_gallery",
+    "sources"
+  ],
+  "properties": {
+    "brand": {
+      "type": "string"
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "visual_summary": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "wordmark_and_symbol": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "computed_ui_colors",
+        "photography_and_state_samples",
+        "interpretation"
+      ],
+      "properties": {
+        "computed_ui_colors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "role",
+              "hex",
+              "evidence_type",
+              "source_id"
+            ],
+            "properties": {
+              "role": {
+                "type": "string"
+              },
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              },
+              "evidence_type": {
+                "$ref": "#/$defs/evidenceType"
+              },
+              "source_id": {
+                "$ref": "#/$defs/sourceId"
+              }
+            }
+          }
+        },
+        "photography_and_state_samples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "hex",
+              "source_id",
+              "asset_id",
+              "usage"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "hex": {
+                "type": "string",
+                "pattern": "^#[0-9A-Fa-f]{6}$"
+              },
+              "source_id": {
+                "$ref": "#/$defs/sourceId"
+              },
+              "asset_id": {
+                "$ref": "#/$defs/assetId"
+              },
+              "usage": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "interpretation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "computed_desktop_roles",
+        "hierarchy"
+      ],
+      "properties": {
+        "computed_desktop_roles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "role",
+              "font_stack",
+              "font_size_css_px",
+              "line_height_css_px",
+              "font_weight",
+              "source_id",
+              "asset_id"
+            ],
+            "properties": {
+              "role": {
+                "type": "string"
+              },
+              "font_stack": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "font_size_css_px": {
+                "type": "integer"
+              },
+              "line_height_css_px": {
+                "type": "number"
+              },
+              "font_weight": {
+                "type": "integer"
+              },
+              "source_id": {
+                "$ref": "#/$defs/sourceId"
+              },
+              "asset_id": {
+                "$ref": "#/$defs/assetId"
+              }
+            }
+          }
+        },
+        "hierarchy": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "layout_and_components": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "desktop_measurements_css_px",
+        "surface_patterns"
+      ],
+      "properties": {
+        "desktop_measurements_css_px": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "viewport_width",
+            "viewport_height",
+            "hero_content_width",
+            "standard_category_inset",
+            "jeans_category_columns",
+            "jeans_category_tile_width_approx",
+            "jeans_category_tile_height_approx",
+            "home_category_columns",
+            "home_category_tile_width_approx",
+            "home_category_tile_height_approx",
+            "jeans_product_grid_columns",
+            "ofelia_gallery_columns",
+            "ofelia_gallery_column_width_approx",
+            "ofelia_gallery_image_height_approx",
+            "single_carousel_image_width_approx",
+            "single_carousel_image_height_approx"
+          ],
+          "properties": {
+            "viewport_width": {
+              "type": "integer"
+            },
+            "viewport_height": {
+              "type": "integer"
+            },
+            "hero_content_width": {
+              "type": "integer"
+            },
+            "standard_category_inset": {
+              "type": "integer"
+            },
+            "jeans_category_columns": {
+              "type": "integer"
+            },
+            "jeans_category_tile_width_approx": {
+              "type": "integer"
+            },
+            "jeans_category_tile_height_approx": {
+              "type": "integer"
+            },
+            "home_category_columns": {
+              "type": "integer"
+            },
+            "home_category_tile_width_approx": {
+              "type": "integer"
+            },
+            "home_category_tile_height_approx": {
+              "type": "integer"
+            },
+            "jeans_product_grid_columns": {
+              "type": "integer"
+            },
+            "ofelia_gallery_columns": {
+              "type": "integer"
+            },
+            "ofelia_gallery_column_width_approx": {
+              "type": "integer"
+            },
+            "ofelia_gallery_image_height_approx": {
+              "type": "integer"
+            },
+            "single_carousel_image_width_approx": {
+              "type": "integer"
+            },
+            "single_carousel_image_height_approx": {
+              "type": "integer"
+            }
+          }
+        },
+        "surface_patterns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "photography_and_art_direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "campaign",
+        "commerce",
+        "sustainability"
+      ],
+      "properties": {
+        "campaign": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "commerce": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "sustainability": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "model_direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sample_and_visible_presentation",
+        "pose_library",
+        "light_and_capture",
+        "fit_cases",
+        "fit_data_boundary"
+      ],
+      "properties": {
+        "sample_and_visible_presentation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "pose_library": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "light_and_capture": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "fit_cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "product",
+              "colour",
+              "source_id",
+              "asset_ids",
+              "shown_size_us",
+              "model_measurements_cm",
+              "on_body",
+              "company_fit_note"
+            ],
+            "properties": {
+              "product": {
+                "type": "string"
+              },
+              "colour": {
+                "type": "string"
+              },
+              "source_id": {
+                "$ref": "#/$defs/sourceId"
+              },
+              "asset_ids": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/assetId"
+                },
+                "uniqueItems": true
+              },
+              "shown_size_us": {
+                "type": "string"
+              },
+              "model_measurements_cm": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "waist",
+                  "hips"
+                ],
+                "properties": {
+                  "waist": {
+                    "type": "number"
+                  },
+                  "hips": {
+                    "type": "number"
+                  },
+                  "height": {
+                    "type": "number"
+                  },
+                  "bust": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "garment_reference_size_us": {
+                "type": "string"
+              },
+              "garment_measurements_cm": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "inseam",
+                  "front_rise",
+                  "leg_opening_as_labeled"
+                ],
+                "properties": {
+                  "inseam": {
+                    "type": "number"
+                  },
+                  "front_rise": {
+                    "type": "number"
+                  },
+                  "leg_opening_as_labeled": {
+                    "type": "number"
+                  }
+                }
+              },
+              "on_body": {
+                "type": "string"
+              },
+              "company_fit_note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "fit_data_boundary": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "asset_gallery": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "asset_id",
+          "title",
+          "filename",
+          "panels"
+        ],
+        "properties": {
+          "asset_id": {
+            "$ref": "#/$defs/assetId"
+          },
+          "title": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "panels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "label",
+                "source_id",
+                "caption"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "source_id": {
+                  "$ref": "#/$defs/sourceId"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "title",
+          "url"
+        ],
+        "properties": {
+          "source_id": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        }
+      }
+    }
+  }
+}
