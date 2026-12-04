@@ -290,7 +290,7 @@
   // ---------- init ----------
   $('brandSelect').innerHTML = Object.entries(BRANDS).map(([k, b]) => `<option value="${k}">${b.name}</option>`).join('');
   $('brandSelect').onchange = e => loadBrand(e.target.value);
-  $('apiKey').oninput = e => { window.APP_KEY = e.target.value.trim(); };
+  $('apiKey').oninput = $('apiKey').onchange = e => { window.APP_KEY = e.target.value.trim(); };
   $('btnCast').onclick = cast;
   $('styleRefIn').onchange = e => { state.styleRefs.push(...[...e.target.files].slice(0, 3 - state.styleRefs.length)); renderRefs(); e.target.value = ''; };
   $('brandIn').onchange = e => e.target.files[0] && loadBrandFile(e.target.files[0]);

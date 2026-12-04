@@ -3,10 +3,11 @@ window.IdeogramAPI = (() => {
   const base = () => (document.getElementById('apiBase').value.trim() || 'https://api.ideogram.ai').replace(/\/$/, '');
 
   async function post(path, form) {
-    if (!window.APP_KEY) throw new Error('Paste your Ideogram API key first (step 1).');
+    const viaProxy = !base().includes('api.ideogram.ai');
+    if (!window.APP_KEY && !viaProxy) throw new Error('Paste your Ideogram API key first (step 1), or run the local proxy with a .env key.');
     let res;
     try {
-      res = await fetch(base() + path, { method: 'POST', headers: { 'Api-Key': window.APP_KEY }, body: form });
+      res = await fetch(base() + path, { method: 'POST', headers: window.APP_KEY ? { 'Api-Key': window.APP_KEY } : {}, body: form });
     } catch (e) {
       throw new Error('Network/CORS error calling Ideogram. Run "node proxy/server.mjs" and set API base to http://localhost:8787. (' + e.message + ')');
     }

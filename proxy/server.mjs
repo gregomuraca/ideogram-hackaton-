@@ -9,6 +9,14 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.md': 'text/plain' };
 
+// Read IDEOGRAM_API_KEY from .env in the repo root (never sent to the browser).
+try {
+  for (const line of fs.readFileSync(path.join(ROOT, '.env'), 'utf8').split('\n')) {
+    const m = line.match(/^\s*([A-Z_]+)\s*=\s*(.*?)\s*$/);
+    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
+  }
+} catch (_) { /* no .env */ }
+const ENV_KEY = process.env.IDEOGRAM_API_KEY || '';
 const PORT = process.env.PORT || 8787;
 const UPSTREAM = 'https://api.ideogram.ai';
 const cors = {
@@ -41,7 +49,7 @@ http.createServer(async (req, res) => {
     const chunks = []; for await (const c of req) chunks.push(c);
     const r = await fetch(UPSTREAM + url.pathname + url.search, {
       method: req.method,
-      headers: { 'Api-Key': req.headers['api-key'] || '', 'Content-Type': req.headers['content-type'] || 'application/json' },
+      headers: { 'Api-Key': req.headers['api-key'] || ENV_KEY, 'Content-Type': req.headers['content-type'] || 'application/json' },
       body: req.method === 'POST' ? Buffer.concat(chunks) : undefined,
     });
     res.writeHead(r.status, { ...cors, 'Content-Type': r.headers.get('content-type') || 'application/json' });
@@ -49,4 +57,7 @@ http.createServer(async (req, res) => {
   } catch (e) {
     res.writeHead(502, cors); res.end(String(e));
   }
-}).listen(PORT, () => console.log(`Lookbook Studio on http://localhost:${PORT}/  (demo: /demo.html)`));
+}).listen(PORT, () => {
+  console.log(ENV_KEY ? 'Using IDEOGRAM_API_KEY from .env' : 'No .env key: paste it in the page');
+  console.log(`Lookbook Studio on http://localhost:${PORT}/  (demo: /demo.html)`);
+});
