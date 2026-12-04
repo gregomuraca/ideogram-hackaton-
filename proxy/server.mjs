@@ -1,0 +1,39 @@
+// Tiny local CORS proxy for the Ideogram API. No dependencies, Node 18+.
+// Run:  node proxy/server.mjs   then set "API base" on the page to http://localhost:8787
+// It forwards /v1/* and /v2/* to https://api.ideogram.ai and lets the page download
+// generated images via /img?url=... (only ideogram.ai hosts). It never logs or stores your key.
+import http from 'node:http';
+
+const PORT = process.env.PORT || 8787;
+const UPSTREAM = 'https://api.ideogram.ai';
+const cors = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
+  'Access-Control-Allow-Headers': 'Api-Key, Content-Type',
+  'Access-Control-Max-Age': '86400',
+};
+
+http.createServer(async (req, res) => {
+  try {
+    if (req.method === 'OPTIONS') { res.writeHead(204, cors); return res.end(); }
+    const url = new URL(req.url, 'http://x');
+    if (url.pathname === '/img') {
+      const target = new URL(url.searchParams.get('url'));
+      if (!/(^|\.)ideogram\.ai$/.test(target.hostname)) { res.writeHead(400, cors); return res.end('host not allowed'); }
+      const r = await fetch(target);
+      res.writeHead(r.status, { ...cors, 'Content-Type': r.headers.get('content-type') || 'image/png' });
+      return res.end(Buffer.from(await r.arrayBuffer()));
+    }
+    if (!/^\/v\d\//.test(url.pathname)) { res.writeHead(404, cors); return res.end('not found'); }
+    const chunks = []; for await (const c of req) chunks.push(c);
+    const r = await fetch(UPSTREAM + url.pathname + url.search, {
+      method: req.method,
+      headers: { 'Api-Key': req.headers['api-key'] || '', 'Content-Type': req.headers['content-type'] || 'application/json' },
+      body: req.method === 'POST' ? Buffer.concat(chunks) : undefined,
+    });
+    res.writeHead(r.status, { ...cors, 'Content-Type': r.headers.get('content-type') || 'application/json' });
+    res.end(Buffer.from(await r.arrayBuffer()));
+  } catch (e) {
+    res.writeHead(502, cors); res.end(String(e));
+  }
+}).listen(PORT, () => console.log(`Ideogram proxy on http://localhost:${PORT}`));
