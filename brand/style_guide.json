@@ -578,6 +578,19 @@
               "G03",
               "G04"
             ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "Carry a matte, warm taupe or pale gray studio sweep continuously from the background beneath the feet. Keep the lower legs and hems clear of a wall-to-floor line. Retain a soft contact shadow for grounding and use broad directional light with gentle fill so facial structure, fabric grain and true wash color remain visible.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03"
+            ]
           }
         ],
         "sustainability": [
@@ -594,6 +607,15 @@
         ]
       },
       "model_direction": {
+        "casting_direction": {
+          "basis": "User-directed production brief for casting and model generation across shoots. The website observations and product-page fit measurements appear separately below.",
+          "adult_age_appearance": "Young adult, with an early-twenties appearance, natural skin texture, and understated makeup.",
+          "height_and_build": "Tall, slender frame with long legs and natural body proportions. Use head-to-toe framing so the silhouette and leg length are visible.",
+          "face_shape": "Slim, narrow oval face with softly defined cheekbones, a fine jawline, and a gently tapered chin. Include a front or slight three-quarter view with the hair clear of the jawline.",
+          "expression": "Calm and self-possessed, with relaxed features and a neutral expression. Use a direct gaze for the lead frame when it suits the shot.",
+          "visual_check": "Check face shape in a relaxed closer portrait and height and proportions in a head-to-toe frame. Once the model is approved, use that frame as the identity reference. Preserve facial structure, complexion, hair and proportions across changes to pose, setting or clothes.",
+          "preset_relationship": "The Ideogram denim preset is one application of this casting direction. Its exact age, height, complexion, hair and makeup are choices for that model."
+        },
         "sample_and_visible_presentation": [
           {
             "evidence_type": "observed",
@@ -714,6 +736,19 @@
               "G01",
               "G05"
             ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "For the lead full-length shot, keep a near-front view with offset feet, then add a small shoulder drop and a slight torso turn. Relax the free hand and let it sit a little clear of the leg. Rest a thumb at the pocket opening when the full hand crowds the pocket or bunches the rise. Keep the look calm and let the head settle naturally.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03"
+            ]
           }
         ],
         "light_and_capture": [
@@ -831,6 +866,84 @@
               "G03",
               "G04"
             ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "For product photography, treat the exact SKU and colorway as the source of truth. Compare the selected source images for rise, ease at hip and thigh, lower-leg shape, inseam, hem break, wash, seam placement, pockets and hardware. Keep observed styling and prompt choices separate from product specifications.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "VAL",
+              "CYNTHIA",
+              "FIT"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03"
+            ]
+          }
+        ],
+        "ideogram_model_preset": {
+          "name": "Full-length denim base model",
+          "intent": "Create a reusable adult model identity for a two-stage workflow. Use the initial jeans as stand-in wardrobe for the casting frame.",
+          "source_ids": [
+            "QA_SAMPLE",
+            "VAL",
+            "JEANS",
+            "CYNTHIA",
+            "CAMILLE"
+          ],
+          "asset_ids": [
+            "G06",
+            "G03",
+            "G02"
+          ],
+          "casting_basis": "Creative direction from the user's review of the generated model. The preset targets a younger adult look, a taller and slimmer silhouette, and a narrower face. Its age, height, and face shape are specifications for this generated model.",
+          "visual_basis": "The reviewed generation provides the identity benchmark and shows where to refine pose and set. The published Val and Cynthia examples provide distinct silhouette references. The intended product stage uses the exact target SKU and wash.",
+          "prompt": "Photorealistic head-to-toe womenswear casting photograph for a premium denim lookbook. Use the approved model frame as the identity reference when supplied. Preserve her narrow oval face, softly defined cheekbones, fine jawline, tapered chin, dark center-parted hair, olive complexion and tall, slender, long-legged proportions. For a new identity use a young adult in her early twenties with those traits, natural skin texture and understated makeup. Her expression is calm and the gaze is relaxed.\n\nShe stands nearly front-on with an easy weight shift, one shoulder slightly lower, the torso gently turned and one knee soft. Stagger her feet a little. One thumb rests at a front pocket opening and the other hand hangs loosely, slightly clear of her thigh. A tucked ivory knit and plain straight-leg indigo jeans keep the waist, hips and both hems visible. Finish with understated pointed boots.\n\nA continuous matte warm-taupe studio sweep extends from behind her to under both boots, with a soft contact shadow. A large soft directional light from camera-left and gentle fill shape the face and fabric. Photograph with natural proportions and subdued color. Vertical 3:4 frame with a little room above the head and below the boots. Quiet, unbranded premium-commerce styling.",
+          "product_shot_prompt": "Use the approved model as the identity reference and the exact selected Cynthia High Rise Straight Jeans and Camille Shoulder Bag photos as separate product references. Keep the same face, body proportions and head-to-toe framing. Reproduce the Cynthia colorway, waistband height, fly and pocket construction, stitching, close fit through waist and hip, straight leg and exact hem break visible in the product reference. Keep the denim creases sparse and consistent with where the fabric bends. Place the Camille at the outer side, on the shoulder or held by its strap as the pose allows. Keep the front rise and hip visible. Match the selected bag's dimensions relative to the body, strap drop, hardware, closure, material and color to the uploaded reference. Use a near-front stance with an easy shoulder drop and a continuous warm-neutral studio sweep underfoot. Use soft directional light that preserves the true denim wash and bag finish.",
+          "product_shot_inputs": [
+            "Approved full-length model identity image.",
+            "Retailer product images for the exact Cynthia SKU, wash and length selected for the shoot.",
+            "Retailer product images for the exact Camille color and material selected for the shoot."
+          ]
+        },
+        "generated_image_review": [
+          {
+            "evidence_type": "observed",
+            "finding": "The reviewed generation matched the casting direction and full-length framing. The pose reads rigid above the waist, the set has a strong horizon at lower-leg height, and the denim reads high-rise with a relatively straight lower leg and tight lap folds.",
+            "source_ids": [
+              "QA_SAMPLE"
+            ],
+            "asset_ids": [
+              "G06"
+            ]
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "The generated silhouette resembles the high-rise straight Cynthia shape more closely than the Val mid-rise wide-leg brief. The image is a useful identity reference. The workshop's selected SKU and wash require their own matched source images for approval.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03"
+            ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "Approve the base for identity, expression, natural proportions and usable head-to-toe framing. Approve a store frame after a separate review of pose, set continuity and product fidelity. Compare front fit, side or back profile and a detail view before calling a multi-view sequence ready.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03",
+              "G04"
+            ]
           }
         ]
       },
@@ -939,6 +1052,38 @@
               "caption": "Circularity and Transparency use white serif labels and large numerals on saturated macro images. A restrained divider separates the tiles."
             }
           ]
+        },
+        {
+          "asset_id": "G06",
+          "title": "Generated denim model critique",
+          "filename": "asset_gallery/06_generated_model_critique.png",
+          "panels": [
+            {
+              "label": "01  Preserve the model",
+              "source_id": "QA_SAMPLE",
+              "caption": "The narrow oval face, tall silhouette, long legs, quiet gaze and head-to-toe crop fit the casting brief. Use this frame as the identity reference for the next pass."
+            },
+            {
+              "label": "02  Relax the upper body",
+              "source_id": "QA_SAMPLE",
+              "caption": "The staggered feet work. The square shoulders, centered head and straight free arm still read posed. Drop one shoulder slightly, rotate the torso a few degrees and give the free hand a soft bend."
+            },
+            {
+              "label": "03  Use a continuous studio sweep",
+              "source_id": "QA_SAMPLE",
+              "caption": "The warm neutral color and soft lighting work. The horizontal wall-to-floor seam interrupts the lower-leg line. Carry the same matte surface beneath the feet and keep a soft contact shadow."
+            },
+            {
+              "label": "04  Check the real denim",
+              "source_id": "QA_SAMPLE",
+              "caption": "This frame reads high-rise and straight, with tension creases across the lap. The original Val brief called for roomier mid-rise wide-leg denim. Check the exact target wash, cut, rise, pockets and hems before using the frame to sell a product."
+            },
+            {
+              "label": "05  Style the item being sold",
+              "source_id": "QA_SAMPLE",
+              "caption": "The plain knit and boots keep the base clean. If Camille is part of the product pairing, place the bag at the outer side so the front rise and both hips stay visible. Match the chosen bag variant and scale to its reference."
+            }
+          ]
         }
       ],
       "sources": [
@@ -986,6 +1131,16 @@
           "source_id": "SUST",
           "title": "Sustainability at Ref",
           "url": "https://www.thereformation.com/sustainability.html"
+        },
+        {
+          "source_id": "QA_SAMPLE",
+          "title": "User-supplied generated denim model, critique sample",
+          "local_reference": "asset_gallery/06_generated_model_critique.png"
+        },
+        {
+          "source_id": "CAMILLE",
+          "title": "Camille Shoulder Bag product page",
+          "url": "https://www.thereformation.com/products/camille-shoulder-bag/1319117.html"
         }
       ]
     }
@@ -1340,6 +1495,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "casting_direction",
         "sample_and_visible_presentation",
         "pose_library",
         "light_and_capture",
@@ -1347,6 +1503,50 @@
         "fit_data_boundary"
       ],
       "properties": {
+        "casting_direction": {
+          "type": "object",
+          "description": "Core casting and model-generation direction for the production guide.",
+          "required": [
+            "basis",
+            "adult_age_appearance",
+            "height_and_build",
+            "face_shape",
+            "expression",
+            "visual_check",
+            "preset_relationship"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "adult_age_appearance": {
+              "type": "string",
+              "minLength": 1
+            },
+            "height_and_build": {
+              "type": "string",
+              "minLength": 1
+            },
+            "face_shape": {
+              "type": "string",
+              "minLength": 1
+            },
+            "expression": {
+              "type": "string",
+              "minLength": 1
+            },
+            "visual_check": {
+              "type": "string",
+              "minLength": 1
+            },
+            "preset_relationship": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
         "sample_and_visible_presentation": {
           "type": "array",
           "items": {
@@ -1459,6 +1659,76 @@
           "items": {
             "$ref": "#/$defs/evidence"
           }
+        },
+        "ideogram_model_preset": {
+          "type": "object",
+          "description": "Optional production preset for generating a reusable model in Ideogram.",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "intent",
+            "source_ids",
+            "asset_ids",
+            "casting_basis",
+            "visual_basis",
+            "prompt"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intent": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/sourceId"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "asset_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/assetId"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "casting_basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "visual_basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "product_shot_prompt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "product_shot_inputs": {
+              "type": "array",
+              "minItems": 3,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "generated_image_review": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
         }
       }
     },
@@ -1516,8 +1786,7 @@
         "additionalProperties": false,
         "required": [
           "source_id",
-          "title",
-          "url"
+          "title"
         ],
         "properties": {
           "source_id": {
@@ -1530,8 +1799,24 @@
             "type": "string",
             "format": "uri",
             "pattern": "^https://"
+          },
+          "local_reference": {
+            "type": "string",
+            "pattern": "^asset_gallery/[^/]+\\.png$"
           }
-        }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "url"
+            ]
+          },
+          {
+            "required": [
+              "local_reference"
+            ]
+          }
+        ]
       }
     }
   }

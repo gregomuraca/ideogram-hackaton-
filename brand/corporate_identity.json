@@ -388,6 +388,45 @@
             ],
             "asset_ids": []
           }
+        ],
+        "generated_product_image_integrity": [
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "As a proposed standard for this production workflow, use a generated casting image for identity and styling development. Before associating an image with a saleable SKU, compare size and scale, accurate color, material appearance, construction and how the piece sits on the body against the chosen product references.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "CYNTHIA",
+              "FIT"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03"
+            ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "Take approved product descriptions, fit notes, measurements, materials and impact claims from the selected product source. An image can show how the generated outfit looks. Product claims require their own supporting record.",
+            "source_ids": [
+              "QA_SAMPLE",
+              "CYNTHIA",
+              "FIT",
+              "REFSCALE"
+            ],
+            "asset_ids": [
+              "G06",
+              "G03"
+            ]
+          },
+          {
+            "evidence_type": "scope_limit",
+            "finding": "The generated-image review and approval guidance describe this project's workflow. The underlying sample was supplied by the user for critique.",
+            "source_ids": [
+              "QA_SAMPLE"
+            ],
+            "asset_ids": [
+              "G06"
+            ]
+          }
         ]
       },
       "institutional_expression": [
@@ -520,6 +559,38 @@
               "caption": "Circularity and Transparency use white serif labels and large numerals on saturated macro images. A restrained divider separates the tiles."
             }
           ]
+        },
+        {
+          "asset_id": "G06",
+          "title": "Generated denim model critique",
+          "filename": "asset_gallery/06_generated_model_critique.png",
+          "panels": [
+            {
+              "label": "01  Preserve the model",
+              "source_id": "QA_SAMPLE",
+              "caption": "The narrow oval face, tall silhouette, long legs, quiet gaze and head-to-toe crop fit the casting brief. Use this frame as the identity reference for the next pass."
+            },
+            {
+              "label": "02  Relax the upper body",
+              "source_id": "QA_SAMPLE",
+              "caption": "The staggered feet work. The square shoulders, centered head and straight free arm still read posed. Drop one shoulder slightly, rotate the torso a few degrees and give the free hand a soft bend."
+            },
+            {
+              "label": "03  Use a continuous studio sweep",
+              "source_id": "QA_SAMPLE",
+              "caption": "The warm neutral color and soft lighting work. The horizontal wall-to-floor seam interrupts the lower-leg line. Carry the same matte surface beneath the feet and keep a soft contact shadow."
+            },
+            {
+              "label": "04  Check the real denim",
+              "source_id": "QA_SAMPLE",
+              "caption": "This frame reads high-rise and straight, with tension creases across the lap. The original Val brief called for roomier mid-rise wide-leg denim. Check the exact target wash, cut, rise, pockets and hems before using the frame to sell a product."
+            },
+            {
+              "label": "05  Style the item being sold",
+              "source_id": "QA_SAMPLE",
+              "caption": "The plain knit and boots keep the base clean. If Camille is part of the product pairing, place the bag at the outer side so the front rise and both hips stay visible. Match the chosen bag variant and scale to its reference."
+            }
+          ]
         }
       ],
       "sources": [
@@ -607,6 +678,16 @@
           "source_id": "SEC_RELEASE",
           "title": "Q3 FY2026 earnings release filed with SEC",
           "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071092/earningsreleaseq3fy26.htm"
+        },
+        {
+          "source_id": "QA_SAMPLE",
+          "title": "User-supplied generated denim model, critique sample",
+          "local_reference": "asset_gallery/06_generated_model_critique.png"
+        },
+        {
+          "source_id": "FIT",
+          "title": "Size guide",
+          "url": "https://www.thereformation.com/fitting-and-sizes.html"
         }
       ]
     }
@@ -813,6 +894,12 @@
           "items": {
             "$ref": "#/$defs/evidence"
           }
+        },
+        "generated_product_image_integrity": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
         }
       }
     },
@@ -882,8 +969,7 @@
         "additionalProperties": false,
         "required": [
           "source_id",
-          "title",
-          "url"
+          "title"
         ],
         "properties": {
           "source_id": {
@@ -896,8 +982,24 @@
             "type": "string",
             "format": "uri",
             "pattern": "^https://"
+          },
+          "local_reference": {
+            "type": "string",
+            "pattern": "^asset_gallery/[^/]+\\.png$"
           }
-        }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "url"
+            ]
+          },
+          {
+            "required": [
+              "local_reference"
+            ]
+          }
+        ]
       }
     }
   }

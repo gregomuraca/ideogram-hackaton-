@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
 
 // Optional .env in the repo root: IDEOGRAM_API_KEY=...
 try {
@@ -19,7 +20,7 @@ try {
 const args = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map(a => a.trim().split(/\s+/)));
 const KEY = process.env.IDEOGRAM_API_KEY;
 if (!KEY) { console.error('Set IDEOGRAM_API_KEY first.'); process.exit(1); }
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'outputs');
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -43,7 +44,7 @@ async function generate({ prompt, aspect, characterRef }) {
   f.append('negative_prompt', brand.negative);
   f.append('aspect_ratio', aspect);
   f.append('rendering_speed', speed);
-  f.append('style_type', 'REALISTIC');
+  f.append('style_type', styleRefs.length ? 'AUTO' : 'REALISTIC');
   f.append('magic_prompt', 'OFF');
   f.append('num_images', '1');
   f.append('seed', String(seed));
