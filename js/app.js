@@ -22,7 +22,7 @@
     const [p1, p2] = state.products;
     return fill(brand.shots[key].prompt, {
       MODEL: modelText(), TOP: $('mTop').value, SHOES: $('mShoes').value,
-      P1: p1.desc, P2: p2.desc, SETTING: $('setting').value,
+      P1: p1.desc, P2: p2.desc, SETTING: $('setting').value, ...productVars(p2),
     });
   }
 
@@ -107,6 +107,9 @@
         p.blob = f; p.src = URL.createObjectURL(f); renderProducts();
       };
       el.querySelectorAll('[data-k]').forEach(inp => inp.oninput = () => { p[inp.dataset.k] = inp.value; });
+      el.querySelectorAll('[data-k]').forEach(inp => inp.onchange = () => {
+        if (state.sheet || state.model) { state.sheet = null; renderSheet(); toast('Product changed: re-cast the model (step 4) so the old outfit is not reused as reference.'); }
+      });
       wrap.append(el);
     });
   }
@@ -148,7 +151,7 @@
     $('sheetGrid').innerHTML = ''; $('sheetGrid').append(card({ loading: true, label: 'character sheet…' }));
     try {
       const [p1] = state.products;
-      const prompt = fill(brand.characterSheet, { MODEL: modelText(), TOP: $('mTop').value, P1: p1.desc, SHOES: $('mShoes').value });
+      const prompt = fill(brand.characterSheet, { MODEL: modelText(), TOP: $('mTop').value, P1: p1.desc, SHOES: $('mShoes').value, ...productVars(state.products[1]) });
       const res = await IdeogramAPI.generate({ prompt, negative_prompt: brand.negative, aspect_ratio: '16x9', rendering_speed: speed(),
         style_type: 'AUTO', num_images: 1, seed: seedVal(), character_reference: ref });
       state.sheet = await toResult(res.data[0], { type: 'sheet', label: 'Character sheet' });

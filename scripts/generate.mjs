@@ -35,7 +35,7 @@ const m = brand.defaults.model;
 const [p1, p2] = brand.defaults.products;
 const fill = (t, map) => t.replace(/\{(\w+)\}/g, (x, k) => (map[k] !== undefined ? map[k] : x));
 const MODEL = fill(brand.model, { AGE: m.age, ETHNICITY: m.ethnicity, BODY: m.body, HAIR: m.hair });
-const VARS = { MODEL, TOP: m.top, SHOES: m.shoes, P1: p1.desc, P2: p2.desc, SETTING: setting };
+const VARS = { MODEL, TOP: m.top, SHOES: m.shoes, P1: p1.desc, P2: p2.desc, SETTING: setting, ...ctx.window.productVars(p2) };
 const styleRefs = (brand.styleRefs || []).map(f => new Blob([fs.readFileSync(path.join(ROOT, f))], { type: 'image/jpeg' }));
 
 // --model 4.6 uses Ideogram 4.6 (POST /v2/image/generate/ideogram-4-6, multipart). It has no
