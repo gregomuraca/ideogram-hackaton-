@@ -1,6 +1,6 @@
 :root {
   --bg: #FFF9F5; --ink: #141414; --muted: #6E6A63; --line: #E4DFD6; --band: #141414; --accent: #295135;
-  --serif: 'Cormorant Garamond', Georgia, serif; --sans: 'Work Sans', system-ui, sans-serif;
+  --serif: 'Exposure', 'Cormorant Garamond', Georgia, serif; --sans: 'Work Sans', system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
