@@ -1,0 +1,964 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reformation brand guide",
+  "description": "A public brand audit of positioning, voice, strategic themes and customer experience. Read examples[0] for the complete populated guide.",
+  "examples": [
+    {
+      "brand": "Reformation",
+      "as_of_date": "2026-12-03",
+      "scope": "Public-facing evidence. Browser observations use the English Canada-market desktop storefront. Corporate evidence includes primary site pages, dated sustainability publications and SEC filings where cited.",
+      "identity_and_positioning": [
+        {
+          "evidence_type": "company_stated",
+          "finding": "The public mission is to bring sustainable fashion to everyone. About Ref frames good construction and fit, premium lower-impact materials, limited runs and factory relationships as parts of that mission.",
+          "source_ids": [
+            "ABOUT",
+            "FRAMEWORK"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "inferred",
+          "finding": "The consumer position is premium, feminine, clothes-first and vintage-informed. It sells the pleasure of getting dressed for an occasion or an ordinary day and makes production choices available at the point of shopping.",
+          "source_ids": [
+            "HOME",
+            "ABOUT",
+            "JEANS",
+            "OFELIA",
+            "HISTORY"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04",
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "inferred",
+          "finding": "Core benefit: an easy-to-imagine outfit with a specific silhouette, fabric and occasion. Supporting benefits are an understanding of fit, a memorable attitude and tools to assess impact or extend the garment’s life.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "VAL",
+            "OFELIA",
+            "REFSCALE",
+            "ENDINGS"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G03",
+            "G04"
+          ]
+        },
+        {
+          "evidence_type": "observed",
+          "finding": "Reformation is the full brand name. Ref is a familiar short form used in product language, program names and messaging. RefScale, Ref Vintage, RefRecycling, Wash Smart, FactoryForward and Happy Endings identify distinct initiatives or resources.",
+          "source_ids": [
+            "ABOUT",
+            "SUST",
+            "HISTORY",
+            "REFSCALE",
+            "ENDINGS"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        }
+      ],
+      "audience_and_use_context": [
+        {
+          "evidence_type": "inferred",
+          "finding": "The site addresses shoppers who buy around both wardrobe staples and specific occasions. The menu combines denim, sweaters, tops, occasion dresses and weddings. Campaign outfits encourage cross-category styling with shoes and accessories.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04"
+          ]
+        },
+        {
+          "evidence_type": "inferred",
+          "finding": "The imagined reader already speaks fashion and wants a quick sense of how something looks and feels. The content uses accessible fit language and puts deeper measurements and material detail one layer below.",
+          "source_ids": [
+            "JEANS",
+            "VAL",
+            "CYNTHIA",
+            "OFELIA"
+          ],
+          "asset_ids": [
+            "G02",
+            "G03",
+            "G04"
+          ]
+        },
+        {
+          "evidence_type": "scope_limit",
+          "finding": "Audience descriptions are inferred from the assortment, merchandising and tone. The sample does not establish customer age, income, geography outside the audited locale or quantitative segmentation.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA"
+          ],
+          "asset_ids": []
+        }
+      ],
+      "brand_pillars": [
+        {
+          "name": "Fashion desirability",
+          "promise": "Clothes worth wanting on their own terms.",
+          "expressions": [
+            "Full-bleed styling and bold editorial photography",
+            "Named pieces and a vocabulary tied to silhouette, era and event",
+            "Confident, lightly flirtatious invitation"
+          ],
+          "proof": [
+            {
+              "evidence_type": "observed",
+              "finding": "Home sells a coherent seasonal look across different shopping entry points, while jeans identifies the shape and rise at a glance.",
+              "source_ids": [
+                "HOME",
+                "JEANS"
+              ],
+              "asset_ids": [
+                "G01",
+                "G02"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fit and quality",
+          "promise": "Help the shopper see how the garment sits, moves and finishes.",
+          "expressions": [
+            "Front and reverse angles",
+            "Product-specific fit notes and styling details",
+            "Measurements and size guidance",
+            "Fiber composition, care and construction details"
+          ],
+          "proof": [
+            {
+              "evidence_type": "observed",
+              "finding": "Cynthia discloses a size-up for the shot. Val separates the model size from the measured garment reference size. Ofelia shows thin straps, a straight neckline, ruching and a rear slit.",
+              "source_ids": [
+                "VAL",
+                "CYNTHIA",
+                "OFELIA",
+                "FIT"
+              ],
+              "asset_ids": [
+                "G03",
+                "G04"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Better processes and disclosure",
+          "promise": "Link materials, sourcing and operations to the fashion story.",
+          "expressions": [
+            "An always-visible sustainability navigation entry",
+            "Program names with detail behind them",
+            "Product-level materials and impact information when displayed",
+            "Separate methodology and reporting destinations"
+          ],
+          "proof": [
+            {
+              "evidence_type": "company_stated",
+              "finding": "Reformation describes RefScale as an internal life-cycle assessment tool covering carbon and water, based on a U.S. clothing comparison and backed by a published methodology.",
+              "source_ids": [
+                "SUST",
+                "REFSCALE",
+                "REPORTS"
+              ],
+              "asset_ids": [
+                "G05"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Longer garment life",
+          "promise": "Give people ways to keep, care for and pass on what they buy.",
+          "expressions": [
+            "Vintage origin story and ongoing drops",
+            "Care and repair pathways",
+            "Resale and recycling resources",
+            "Circularity goal tied to materials, construction and end of use"
+          ],
+          "proof": [
+            {
+              "evidence_type": "company_stated",
+              "finding": "The 2026–2030 framework and Happy Endings portal connect product durability with customer care, repair, resale and recycling.",
+              "source_ids": [
+                "HISTORY",
+                "FRAMEWORK",
+                "ENDINGS",
+                "CIRCULAR"
+              ],
+              "asset_ids": [
+                "G05"
+              ]
+            }
+          ]
+        }
+      ],
+      "verbal_identity": {
+        "voice_traits": [
+          {
+            "evidence_type": "inferred",
+            "finding": "Confident and convivial: the brand addresses the reader in the second person and speaks in the first-person plural. It assumes a friendly relationship from the first line.",
+            "source_ids": [
+              "HOME",
+              "ABOUT",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G01",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "Cheeky and observant: it uses light provocation, body-aware denim language, cultural shorthand, contractions and asides. Flirtation is especially visible in campaigns and garment introductions.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "CYNTHIA",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G03",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "Specific when it matters: technical blocks provide fiber percentages, construction and country of production, with fewer jokes where the user is making a selection or reading a factual claim.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA",
+              "REFSCALE"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The editorial surface mixes short plain lines with a longer explanatory rhythm. A compact opening hook often gives way to a neutral feature sentence, a fit judgment or a lightly humorous closer.",
+            "source_ids": [
+              "HOME",
+              "VAL",
+              "OFELIA",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G01",
+              "G03",
+              "G04",
+              "G05"
+            ]
+          }
+        ],
+        "surface_registers": [
+          {
+            "surface": "Campaign",
+            "register": "A short attitude-led invitation paired with a lower-case action link.",
+            "sources": [
+              "HOME"
+            ],
+            "assets": [
+              "G01"
+            ]
+          },
+          {
+            "surface": "Category",
+            "register": "Searchable plain product terms, then a short conversational line or repetition for rhythm.",
+            "sources": [
+              "JEANS"
+            ],
+            "assets": [
+              "G02"
+            ]
+          },
+          {
+            "surface": "Product",
+            "register": "A hook and concise silhouette description, followed by precise fit, material and service labels.",
+            "sources": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "assets": [
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "surface": "Sustainability and About",
+            "register": "Familiar greeting or cheeky headline, followed by concrete programs, process detail and references.",
+            "sources": [
+              "SUST",
+              "ABOUT",
+              "FRAMEWORK"
+            ],
+            "assets": [
+              "G05"
+            ]
+          },
+          {
+            "surface": "Investor disclosure",
+            "register": "Standard securities-reporting language with defined terms and dated performance or risk disclosures.",
+            "sources": [
+              "SEC",
+              "SEC_RELEASE"
+            ],
+            "assets": []
+          }
+        ],
+        "short_site_examples": [
+          {
+            "text": "You’d look good in these",
+            "technique": "Direct address with confidence",
+            "source_id": "HOME",
+            "asset_id": "G01"
+          },
+          {
+            "text": "lots of jeans.",
+            "technique": "Comic repetition following useful taxonomy",
+            "source_id": "JEANS",
+            "asset_id": "G02"
+          },
+          {
+            "text": "On my way.",
+            "technique": "A social micro-scene before garment details",
+            "source_id": "OFELIA",
+            "asset_id": "G04"
+          },
+          {
+            "text": "Oh hi, we’re Reformation",
+            "technique": "Conversational institutional introduction",
+            "source_id": "ABOUT",
+            "asset_id": "G05"
+          },
+          {
+            "text": "Being naked is the #1 most sustainable option. We’re #2.",
+            "technique": "Self-aware provocation as a recurring sustainability line",
+            "source_id": "SUST",
+            "asset_id": "G05"
+          }
+        ],
+        "writing_patterns": [
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "For a campaign, pair one short line about a look or moment with a plain action. Leave the product card and purchase controls free of extra explanation.",
+            "source_ids": [
+              "HOME",
+              "JEANS",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G01",
+              "G02",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "For a product, describe the use or mood in one sentence, then give rise or neckline, shape, length, ease, closure, material, care and origin where relevant. Treat the model's size and garment specs as separate fields.",
+            "source_ids": [
+              "VAL",
+              "CYNTHIA",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          },
+          {
+            "evidence_type": "derived_guidance",
+            "finding": "For a sustainability message, connect the hook to an actual process or customer action. Name the methodology, date, product scope, metric and comparison if the sentence makes a measurable claim.",
+            "source_ids": [
+              "SUST",
+              "REFSCALE",
+              "REPORTS",
+              "FRAMEWORK"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          }
+        ]
+      },
+      "brand_experience": [
+        {
+          "evidence_type": "observed",
+          "finding": "A shared masthead and photo-led visual language carries through shopping, About and sustainability. A separate utility entry lets customers find sustainability from the navigation without shifting how they shop clothes.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "ABOUT",
+            "SUST"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "observed",
+          "finding": "Commerce uses curated entry points followed by informative filters, product angles, size guides and fit notes. Secondary shopping prompts such as related products retain the consumer voice.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04"
+          ]
+        },
+        {
+          "evidence_type": "observed",
+          "finding": "Sign-up, search and store announcements extend the direct, informal voice into functional UI. Service information stays close to the primary action on the product page.",
+          "source_ids": [
+            "HOME",
+            "JEANS",
+            "OFELIA",
+            "STORES"
+          ],
+          "asset_ids": [
+            "G01",
+            "G02",
+            "G04"
+          ]
+        },
+        {
+          "evidence_type": "inferred",
+          "finding": "Model direction is an expression of brand attitude and usable fit information. The gaze, stance and styling carry the fashion cue, while the crop and sizing disclosure support a purchase decision. The style guide includes the full pose and lighting analysis.",
+          "source_ids": [
+            "HOME",
+            "VAL",
+            "CYNTHIA",
+            "OFELIA"
+          ],
+          "asset_ids": [
+            "G01",
+            "G03",
+            "G04"
+          ]
+        }
+      ],
+      "related_guides": [
+        "style_guide.json",
+        "corporate_identity.json"
+      ],
+      "asset_gallery": [
+        {
+          "asset_id": "G01",
+          "title": "Campaign and wordmark",
+          "filename": "asset_gallery/01_campaign_and_wordmark.png",
+          "panels": [
+            {
+              "label": "A · Homepage hero",
+              "source_id": "HOME",
+              "caption": "Large reversed wordmark, white serif headline and a short underlined link sit on the image. Warm wood and reflective gold sequins carry the color."
+            },
+            {
+              "label": "B · Four editorial category cards",
+              "source_id": "HOME",
+              "caption": "The plywood and blue rug carry through a standing profile, a seated pose, a closer portrait and a full-length stance."
+            }
+          ]
+        },
+        {
+          "asset_id": "G02",
+          "title": "Jeans category and commerce",
+          "filename": "asset_gallery/02_jeans_category_and_commerce.png",
+          "panels": [
+            {
+              "label": "A · Category navigation",
+              "source_id": "JEANS",
+              "caption": "Black wordmark on white. Six equal portrait crops prioritize waistband, leg shape and shoes. Filters sit below the editorial row."
+            },
+            {
+              "label": "B · Product grid and quick add",
+              "source_id": "JEANS",
+              "caption": "Four edge-to-edge cards, plain text below, small favorite heart and a size tray layered on a hovered tile."
+            }
+          ]
+        },
+        {
+          "asset_id": "G03",
+          "title": "Model direction · denim",
+          "filename": "asset_gallery/03_model_direction_denim.png",
+          "panels": [
+            {
+              "label": "A · Val upper pose",
+              "source_id": "VAL",
+              "caption": "Pocket hand, low-held bag, subtle angle through the shoulders, dark loose hair and red lip. Warm gray backdrop."
+            },
+            {
+              "label": "B · Cynthia waist and thigh",
+              "source_id": "CYNTHIA",
+              "caption": "Head intentionally outside the crop. One hand opens the pocket area, while a bent knee exposes the rise and contours."
+            },
+            {
+              "label": "C · Val hem and footwear",
+              "source_id": "VAL",
+              "caption": "Wide, full-length legs drop over pointed boots. The offset feet keep both hems readable."
+            },
+            {
+              "label": "D · Cynthia hem and fit disclosure",
+              "source_id": "CYNTHIA",
+              "caption": "Near-ankle break over slim black heels. The adjacent copy discloses that the model sized up for the photographed fit."
+            }
+          ]
+        },
+        {
+          "asset_id": "G04",
+          "title": "Model direction · silk",
+          "filename": "asset_gallery/04_model_direction_silk.png",
+          "panels": [
+            {
+              "label": "A · Full-length and near-front views",
+              "source_id": "OFELIA",
+              "caption": "Straight arms and direct gaze keep the neckline and waist readable. The second image reveals the charmeuse sheen and the defined cast shadow."
+            },
+            {
+              "label": "B · Surface detail and reverse angle",
+              "source_id": "OFELIA",
+              "caption": "The sequence moves from print and sheen to the turned torso, fine straps and visible back slit. Product controls remain in the right column."
+            }
+          ]
+        },
+        {
+          "asset_id": "G05",
+          "title": "Corporate story and sustainability",
+          "filename": "asset_gallery/05_corporate_story_and_sustainability.png",
+          "panels": [
+            {
+              "label": "A · About Ref hero",
+              "source_id": "ABOUT",
+              "caption": "A front-lit model in green satin stands against dark water and an orange dusk horizon. The company introduction uses the same white-over-image system."
+            },
+            {
+              "label": "B · Mission opening",
+              "source_id": "ABOUT",
+              "caption": "The first prose block moves to a narrow, centered serif column. An underlined link on the opening date leads to the brand history."
+            },
+            {
+              "label": "C · Sustainability hero",
+              "source_id": "SUST",
+              "caption": "Centered white serif copy sits on a dark leaf macro. The recurring line introduces sustainability with the brand’s familiar humor."
+            },
+            {
+              "label": "D · Chapter tiles",
+              "source_id": "SUST",
+              "caption": "Circularity and Transparency use white serif labels and large numerals on saturated macro images. A restrained divider separates the tiles."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "HOME",
+          "title": "Storefront homepage",
+          "url": "https://www.thereformation.com/"
+        },
+        {
+          "source_id": "JEANS",
+          "title": "Jeans category",
+          "url": "https://www.thereformation.com/jeans"
+        },
+        {
+          "source_id": "VAL",
+          "title": "Val 90s Mid Rise Wide Leg Jeans, Burnside",
+          "url": "https://www.thereformation.com/products/val-90s-mid-rise-wide-leg-jeans/1312840URN.html"
+        },
+        {
+          "source_id": "CYNTHIA",
+          "title": "Cynthia High Rise Straight Long Jeans, Lanier",
+          "url": "https://www.thereformation.com/products/cynthia-high-rise-straight-long-jeans/1307097IER.html?lang=en_CA"
+        },
+        {
+          "source_id": "OFELIA",
+          "title": "Ofelia Silk Dress, Emerald Tapestry",
+          "url": "https://www.thereformation.com/products/ofelia-silk-dress/1320564ETP.html?dwvar_1320564ETP_color=ETP"
+        },
+        {
+          "source_id": "FIT",
+          "title": "Size guide",
+          "url": "https://www.thereformation.com/fitting-and-sizes.html"
+        },
+        {
+          "source_id": "ABOUT",
+          "title": "About Ref",
+          "url": "https://www.thereformation.com/sustainability/oh-hi.html"
+        },
+        {
+          "source_id": "SUST",
+          "title": "Sustainability at Ref",
+          "url": "https://www.thereformation.com/sustainability.html"
+        },
+        {
+          "source_id": "HISTORY",
+          "title": "Ref timeline",
+          "url": "https://www.thereformation.com/timeline.html"
+        },
+        {
+          "source_id": "REPORTS",
+          "title": "Sustainability report archive",
+          "url": "https://www.thereformation.com/sustainability-report.html"
+        },
+        {
+          "source_id": "FRAMEWORK",
+          "title": "2026–2030 sustainability framework",
+          "url": "https://media.thereformation.com/image/upload/v1783539786/Sus_Framework_2026_eng_vefjfw.pdf"
+        },
+        {
+          "source_id": "REFSCALE",
+          "title": "RefScale methodology overview",
+          "url": "https://www.thereformation.com/sustainability/what-is-refscale.html"
+        },
+        {
+          "source_id": "CIRCULAR",
+          "title": "Circularity roadmap",
+          "url": "https://www.thereformation.com/circularity.html"
+        },
+        {
+          "source_id": "ENDINGS",
+          "title": "Happy Endings",
+          "url": "https://www.thereformation.com/happy-endings.html"
+        },
+        {
+          "source_id": "STORES",
+          "title": "Store directory",
+          "url": "https://www.thereformation.com/stores.html"
+        },
+        {
+          "source_id": "SEC",
+          "title": "Form 10-Q, quarter ended September 26, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071778/lymi-20260926.htm"
+        },
+        {
+          "source_id": "SEC_RELEASE",
+          "title": "Q3 FY2026 earnings release filed with SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071092/earningsreleaseq3fy26.htm"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "assetId": {
+      "type": "string",
+      "pattern": "^G[0-9]{2}$"
+    },
+    "evidenceType": {
+      "enum": [
+        "observed",
+        "measured",
+        "company_stated",
+        "filed",
+        "inferred",
+        "derived_guidance",
+        "scope_limit"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "evidence_type",
+        "finding",
+        "source_ids",
+        "asset_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evidence_type": {
+          "$ref": "#/$defs/evidenceType"
+        },
+        "finding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "asset_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assetId"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "brand",
+    "as_of_date",
+    "scope",
+    "identity_and_positioning",
+    "audience_and_use_context",
+    "brand_pillars",
+    "verbal_identity",
+    "brand_experience",
+    "related_guides",
+    "asset_gallery",
+    "sources"
+  ],
+  "properties": {
+    "brand": {
+      "type": "string"
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "identity_and_positioning": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "audience_and_use_context": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "brand_pillars": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "promise",
+          "expressions",
+          "proof"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "promise": {
+            "type": "string"
+          },
+          "expressions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "proof": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/evidence"
+            }
+          }
+        }
+      }
+    },
+    "verbal_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "voice_traits",
+        "surface_registers",
+        "short_site_examples",
+        "writing_patterns"
+      ],
+      "properties": {
+        "voice_traits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "surface_registers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "surface",
+              "register",
+              "sources",
+              "assets"
+            ],
+            "properties": {
+              "surface": {
+                "type": "string"
+              },
+              "register": {
+                "type": "string"
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/sourceId"
+                },
+                "uniqueItems": true
+              },
+              "assets": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/assetId"
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        "short_site_examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "technique",
+              "source_id",
+              "asset_id"
+            ],
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "technique": {
+                "type": "string"
+              },
+              "source_id": {
+                "$ref": "#/$defs/sourceId"
+              },
+              "asset_id": {
+                "$ref": "#/$defs/assetId"
+              }
+            }
+          }
+        },
+        "writing_patterns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "brand_experience": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "related_guides": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "asset_gallery": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "asset_id",
+          "title",
+          "filename",
+          "panels"
+        ],
+        "properties": {
+          "asset_id": {
+            "$ref": "#/$defs/assetId"
+          },
+          "title": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "panels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "label",
+                "source_id",
+                "caption"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "source_id": {
+                  "$ref": "#/$defs/sourceId"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "title",
+          "url"
+        ],
+        "properties": {
+          "source_id": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        }
+      }
+    }
+  }
+}

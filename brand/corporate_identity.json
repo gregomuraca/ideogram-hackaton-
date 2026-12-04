@@ -1,0 +1,904 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reformation corporate identity",
+  "description": "An evidence-based reference for the public corporation, operating philosophy, and sustainability strategy. Read examples[0] for the complete populated guide.",
+  "examples": [
+    {
+      "brand": "Reformation",
+      "as_of_date": "2026-12-03",
+      "scope": "Public-facing evidence. Browser observations use the English Canada-market desktop storefront. Corporate evidence includes primary site pages, dated sustainability publications and SEC filings where cited.",
+      "company_profile": [
+        {
+          "evidence_type": "filed",
+          "finding": "The public issuer is Reformation Inc., formerly REF Topco, Inc. The Delaware corporation changed its legal name on April 11, 2025 and is headquartered in Los Angeles, California. The interim filing covers Reformation Inc. and its subsidiaries.",
+          "source_ids": [
+            "SEC"
+          ],
+          "asset_ids": []
+        },
+        {
+          "evidence_type": "filed",
+          "finding": "The company identifies itself as NYSE: REF in its November 5, 2026 earnings release. The third-quarter filing references its July 30, 2026 final IPO prospectus.",
+          "source_ids": [
+            "SEC",
+            "SEC_RELEASE"
+          ],
+          "asset_ids": []
+        },
+        {
+          "evidence_type": "filed",
+          "finding": "The company sells apparel and accessories through its website and company-owned stores in the U.S. and abroad, and through wholesale and other channels.",
+          "source_ids": [
+            "SEC"
+          ],
+          "asset_ids": []
+        },
+        {
+          "evidence_type": "company_stated",
+          "finding": "The consumer brand dates its origin to 2009, when it started by retailoring vintage garments at a Los Angeles storefront. This is the brand-origin date used in its public story.",
+          "source_ids": [
+            "ABOUT",
+            "HISTORY"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        }
+      ],
+      "philosophy": [
+        {
+          "evidence_type": "company_stated",
+          "finding": "The mission is to make sustainable fashion available to everyone. The public narrative ties that mission to material and vintage sourcing, garment construction and fit, supply chain practices, and what happens during and after use.",
+          "source_ids": [
+            "ABOUT",
+            "SUST",
+            "FRAMEWORK"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "company_stated",
+          "finding": "The 2026–2030 framework places Circular by 2030 at the core, with Climate Action and Social Responsibility as core practices and Transparency as a core principle. It describes innovation, collaboration and leadership as ways to extend the work beyond its own operations.",
+          "source_ids": [
+            "FRAMEWORK"
+          ],
+          "asset_ids": []
+        },
+        {
+          "evidence_type": "company_stated",
+          "finding": "The framework calls for stakeholder input, decision-making informed by data, accountability across teams, and evaluating investment returns alongside sustainability impact.",
+          "source_ids": [
+            "FRAMEWORK",
+            "REPORT25"
+          ],
+          "asset_ids": []
+        },
+        {
+          "evidence_type": "inferred",
+          "finding": "The public philosophy only works as a consumer story if the clothing is appealing and durable enough to stay in use. The company links desirability to longer use through fit, quality, care and recirculation resources.",
+          "source_ids": [
+            "ABOUT",
+            "FRAMEWORK",
+            "ENDINGS"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "year": 2009,
+          "event": "Retailored vintage in Los Angeles, then moved into making original products.",
+          "source_id": "HISTORY"
+        },
+        {
+          "year": 2013,
+          "event": "Launched online and opened its downtown Los Angeles factory.",
+          "source_id": "HISTORY"
+        },
+        {
+          "year": 2014,
+          "event": "Launched the first Bridal line.",
+          "source_id": "HISTORY"
+        },
+        {
+          "year": 2015,
+          "event": "Introduced RefScale and began offsetting its company footprint, according to the timeline.",
+          "source_id": "HISTORY"
+        },
+        {
+          "year": 2017,
+          "event": "Published its first public sustainability report and launched Ref Jeans.",
+          "source_id": "HISTORY"
+        },
+        {
+          "year": 2025,
+          "event": "Reformation reports reaching its Climate Positive goal for 2025 under its own accounting approach.",
+          "source_id": "REPORT25"
+        },
+        {
+          "year": 2026,
+          "event": "Published an updated 2026–2030 framework centered on circularity and references its IPO prospectus in the third-quarter Form 10-Q.",
+          "source_id": "SEC",
+          "additional_source_ids": [
+            "FRAMEWORK"
+          ]
+        }
+      ],
+      "operating_model": {
+        "development_and_demand": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "Reformation says it makes small quantities of new products for weekly limited-edition releases, and uses sales, preorder and waitlist signals to decide what to make again. It presents the approach as a way to limit unsold output and learn from demand.",
+            "source_ids": [
+              "ABOUT",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "The company combines its own Los Angeles manufacturing operation with partner factories. It names quality, price, speed, environmental impact and working conditions as inputs to factory selection.",
+            "source_ids": [
+              "ABOUT",
+              "SUST",
+              "FACTORIES"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          }
+        ],
+        "materials_and_chemistry": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "Ref Fiber Standards rank materials by combined social and environmental criteria, including greenhouse gases, water, land, chemistry, human rights, animal welfare, care implications and availability. The scale runs A through E and supplies examples and certification conditions.",
+            "source_ids": [
+              "SUST",
+              "REPORT25"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "The company points to deadstock, recycled inputs, next-generation options and regenerative materials as sourcing pathways. The Val and Cynthia pages are examples of SKU-level declarations with fiber percentages and care instructions.",
+            "source_ids": [
+              "SUST",
+              "CIRCULAR",
+              "VAL",
+              "CYNTHIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "Clean Chemistry uses a Manufacturing Restricted Substance List and a separate Restricted Substance List. FactoryForward is described as a supplier-improvement program covering renewable energy, water efficiency, chemistry and people practices.",
+            "source_ids": [
+              "SUST",
+              "CIRCULAR"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          }
+        ],
+        "worker_and_supplier_practices": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "Reformation says it publicly identifies all Tier 1 finished-goods manufacturers and subcontractors and participates in the Transparency Pledge and Open Supply Hub. This describes the stated Tier 1 disclosure scope.",
+            "source_ids": [
+              "FACTORIES",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "It requires its direct cut, sew and finish manufacturing partners to follow its Code of Conduct. Its published procedure calls for third-party assessments of Tier 1 and strategic Tier 2 suppliers, corrective action, status rating, follow-up and remediation.",
+            "source_ids": [
+              "FACTORIES"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "It describes collaboration with civil society organizations, unions and local advocates, and emphasizes worker voice, grievance channels and continuous improvement beyond a point-in-time audit.",
+            "source_ids": [
+              "FACTORIES",
+              "SUST"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          }
+        ]
+      },
+      "climate_and_circularity": {
+        "climate_position": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "The 2025 year-end report says Reformation achieved the company’s Climate Positive goal for 2025. The report identifies footprint reductions and nature-based carbon removal projects as components of the plan. The framework describes ongoing reduction and longer-term decarbonization work.",
+            "source_ids": [
+              "REPORT25",
+              "FRAMEWORK",
+              "ABOUT"
+            ],
+            "asset_ids": [
+              "G05"
+            ]
+          },
+          {
+            "evidence_type": "scope_limit",
+            "finding": "The Climate Positive label is a dated company-reported outcome under its methodology. Its meaning depends on the emissions inventory, scopes, baseline, calculation and removal accounting. It does not independently establish an outcome for every product, future year, or part of the supply chain.",
+            "source_ids": [
+              "REPORT25",
+              "FRAMEWORK"
+            ],
+            "asset_ids": []
+          }
+        ],
+        "circular_by_2030": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "The roadmap sets a 2030 objective to use as little virgin material as practicable and to have a recycling solution for everything it makes. Its definition refers to the company’s take-back and processing solution, including textile-to-textile recycling or upcycling, with other pathways explored for materials that cannot circulate in fashion.",
+            "source_ids": [
+              "CIRCULAR",
+              "FRAMEWORK"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "The roadmap initially emphasizes primary fabrics and materials, while it explores trim, thread and easier disassembly. It discusses waste, care and repair, packaging, resale, recycled feedstocks, traceability and digital product information.",
+            "source_ids": [
+              "CIRCULAR",
+              "FRAMEWORK"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "The roadmap identifies potential barriers including limited recycling infrastructure, degradation of some fibers, adverse cost or environmental tradeoffs, and durability tradeoffs for some recycled inputs.",
+            "source_ids": [
+              "CIRCULAR"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "inferred",
+            "finding": "Execution is distributed across the brand’s product design and supply chain, customer use and returns, and external recycling partners and infrastructure. The ambition is distinct from delivery.",
+            "source_ids": [
+              "CIRCULAR",
+              "ENDINGS",
+              "FRAMEWORK"
+            ],
+            "asset_ids": []
+          }
+        ],
+        "customer_programs": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "Happy Endings organizes use-phase services into care, tailoring or repair, resale and RefRecycling. Supporting pages mention ThredUp, Poshmark and SuperCircle. Availability differs by service and region, so local eligibility belongs with each program claim.",
+            "source_ids": [
+              "ENDINGS",
+              "SUST",
+              "ABOUT"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "Wash Smart covers care habits such as washing less, cold washing and line drying where appropriate. SKU-level care instructions still depend on material and construction. Vintage is positioned both as an origin story and a continued way to circulate existing apparel.",
+            "source_ids": [
+              "SUST",
+              "HISTORY",
+              "VAL",
+              "OFELIA"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          }
+        ]
+      },
+      "transparency_and_claims": {
+        "refscale": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "RefScale models carbon and water across much of a product life cycle. Its comparison is framed against apparel commonly bought in the U.S. The website describes water reporting in terms of consumption and local scarcity and links to a fuller model methodology.",
+            "source_ids": [
+              "REFSCALE"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "The company says it uses an outside consultant to review the methodology annually. This concerns the methodology and should be distinguished from certification of individual products.",
+            "source_ids": [
+              "REFSCALE",
+              "REPORTS"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "The sampled Ofelia page displayed an estimated carbon footprint of about 44 lb. CO2 and about 15% less than its stated comparison. The inspected Canada-market Val and Cynthia pages did not show the same sustainability-impact disclosure in the accessible product details during this audit.",
+            "source_ids": [
+              "OFELIA",
+              "VAL",
+              "CYNTHIA",
+              "REFSCALE"
+            ],
+            "asset_ids": [
+              "G03",
+              "G04"
+            ]
+          }
+        ],
+        "corporate_reporting": [
+          {
+            "evidence_type": "company_stated",
+            "finding": "The sustainability report hub publishes periodic company updates and an archive. At audit time it linked a mid-year update. The examples here use the accessible 2025 year-end report and the 2026–2030 framework for dated corporate claims.",
+            "source_ids": [
+              "REPORTS",
+              "REPORT25",
+              "FRAMEWORK"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "company_stated",
+            "finding": "The 2025 report describes a materiality assessment including employees, customers, suppliers, board members and industry experts. It says product quality and durability emerged as especially important alongside climate and human rights.",
+            "source_ids": [
+              "REPORT25"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "observed",
+            "finding": "Investor relations and the SEC filing provide separate channels for legal entity and financial disclosures. The public site also exposes supplier transparency and accessibility links in its footer.",
+            "source_ids": [
+              "IR",
+              "SEC",
+              "HOME",
+              "FACTORIES"
+            ],
+            "asset_ids": []
+          },
+          {
+            "evidence_type": "scope_limit",
+            "finding": "This guide reports the brand’s stated practices and what appears in its filings. It does not independently audit impact, factory compliance or marketing claim substantiation.",
+            "source_ids": [
+              "FACTORIES",
+              "REPORT25",
+              "SEC"
+            ],
+            "asset_ids": []
+          }
+        ]
+      },
+      "institutional_expression": [
+        {
+          "evidence_type": "observed",
+          "finding": "The About page uses the consumer visual system, opening with an editorial image before switching to narrow serif prose, linked history, factories, care, reporting and merchandise.",
+          "source_ids": [
+            "ABOUT"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "observed",
+          "finding": "The Sustainability page turns the company story into four browseable subject areas: materials, practices, circularity and transparency. It reuses the recurring line and nature or textile macros rather than a separate corporate logo language on the sampled page.",
+          "source_ids": [
+            "SUST",
+            "ABOUT"
+          ],
+          "asset_ids": [
+            "G05"
+          ]
+        },
+        {
+          "evidence_type": "inferred",
+          "finding": "The identity has different registers across consumer, sustainability and investor surfaces. A fashion-image and conversational layer attracts attention, and a documentary layer supplies methods, programs, and filings with a higher density of detail.",
+          "source_ids": [
+            "HOME",
+            "ABOUT",
+            "SUST",
+            "FRAMEWORK",
+            "SEC"
+          ],
+          "asset_ids": [
+            "G01",
+            "G05"
+          ]
+        }
+      ],
+      "related_guides": [
+        "brand_guide.json",
+        "style_guide.json"
+      ],
+      "asset_gallery": [
+        {
+          "asset_id": "G01",
+          "title": "Campaign and wordmark",
+          "filename": "asset_gallery/01_campaign_and_wordmark.png",
+          "panels": [
+            {
+              "label": "A · Homepage hero",
+              "source_id": "HOME",
+              "caption": "Large reversed wordmark, white serif headline and a short underlined link sit on the image. Warm wood and reflective gold sequins carry the color."
+            },
+            {
+              "label": "B · Four editorial category cards",
+              "source_id": "HOME",
+              "caption": "The plywood and blue rug carry through a standing profile, a seated pose, a closer portrait and a full-length stance."
+            }
+          ]
+        },
+        {
+          "asset_id": "G03",
+          "title": "Model direction · denim",
+          "filename": "asset_gallery/03_model_direction_denim.png",
+          "panels": [
+            {
+              "label": "A · Val upper pose",
+              "source_id": "VAL",
+              "caption": "Pocket hand, low-held bag, subtle angle through the shoulders, dark loose hair and red lip. Warm gray backdrop."
+            },
+            {
+              "label": "B · Cynthia waist and thigh",
+              "source_id": "CYNTHIA",
+              "caption": "Head intentionally outside the crop. One hand opens the pocket area, while a bent knee exposes the rise and contours."
+            },
+            {
+              "label": "C · Val hem and footwear",
+              "source_id": "VAL",
+              "caption": "Wide, full-length legs drop over pointed boots. The offset feet keep both hems readable."
+            },
+            {
+              "label": "D · Cynthia hem and fit disclosure",
+              "source_id": "CYNTHIA",
+              "caption": "Near-ankle break over slim black heels. The adjacent copy discloses that the model sized up for the photographed fit."
+            }
+          ]
+        },
+        {
+          "asset_id": "G04",
+          "title": "Model direction · silk",
+          "filename": "asset_gallery/04_model_direction_silk.png",
+          "panels": [
+            {
+              "label": "A · Full-length and near-front views",
+              "source_id": "OFELIA",
+              "caption": "Straight arms and direct gaze keep the neckline and waist readable. The second image reveals the charmeuse sheen and the defined cast shadow."
+            },
+            {
+              "label": "B · Surface detail and reverse angle",
+              "source_id": "OFELIA",
+              "caption": "The sequence moves from print and sheen to the turned torso, fine straps and visible back slit. Product controls remain in the right column."
+            }
+          ]
+        },
+        {
+          "asset_id": "G05",
+          "title": "Corporate story and sustainability",
+          "filename": "asset_gallery/05_corporate_story_and_sustainability.png",
+          "panels": [
+            {
+              "label": "A · About Ref hero",
+              "source_id": "ABOUT",
+              "caption": "A front-lit model in green satin stands against dark water and an orange dusk horizon. The company introduction uses the same white-over-image system."
+            },
+            {
+              "label": "B · Mission opening",
+              "source_id": "ABOUT",
+              "caption": "The first prose block moves to a narrow, centered serif column. An underlined link on the opening date leads to the brand history."
+            },
+            {
+              "label": "C · Sustainability hero",
+              "source_id": "SUST",
+              "caption": "Centered white serif copy sits on a dark leaf macro. The recurring line introduces sustainability with the brand’s familiar humor."
+            },
+            {
+              "label": "D · Chapter tiles",
+              "source_id": "SUST",
+              "caption": "Circularity and Transparency use white serif labels and large numerals on saturated macro images. A restrained divider separates the tiles."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "HOME",
+          "title": "Storefront homepage",
+          "url": "https://www.thereformation.com/"
+        },
+        {
+          "source_id": "VAL",
+          "title": "Val 90s Mid Rise Wide Leg Jeans, Burnside",
+          "url": "https://www.thereformation.com/products/val-90s-mid-rise-wide-leg-jeans/1312840URN.html"
+        },
+        {
+          "source_id": "CYNTHIA",
+          "title": "Cynthia High Rise Straight Long Jeans, Lanier",
+          "url": "https://www.thereformation.com/products/cynthia-high-rise-straight-long-jeans/1307097IER.html?lang=en_CA"
+        },
+        {
+          "source_id": "OFELIA",
+          "title": "Ofelia Silk Dress, Emerald Tapestry",
+          "url": "https://www.thereformation.com/products/ofelia-silk-dress/1320564ETP.html?dwvar_1320564ETP_color=ETP"
+        },
+        {
+          "source_id": "ABOUT",
+          "title": "About Ref",
+          "url": "https://www.thereformation.com/sustainability/oh-hi.html"
+        },
+        {
+          "source_id": "SUST",
+          "title": "Sustainability at Ref",
+          "url": "https://www.thereformation.com/sustainability.html"
+        },
+        {
+          "source_id": "HISTORY",
+          "title": "Ref timeline",
+          "url": "https://www.thereformation.com/timeline.html"
+        },
+        {
+          "source_id": "FACTORIES",
+          "title": "Factories and supplier assessment",
+          "url": "https://www.thereformation.com/sustainability/factories.html"
+        },
+        {
+          "source_id": "REPORTS",
+          "title": "Sustainability report archive",
+          "url": "https://www.thereformation.com/sustainability-report.html"
+        },
+        {
+          "source_id": "REPORT25",
+          "title": "2025 year-end sustainability report",
+          "url": "https://media.thereformation.com/image/upload/v1775856621/Sustainability%202025%20EOY%20Report_V4_erv9hu.pdf"
+        },
+        {
+          "source_id": "FRAMEWORK",
+          "title": "2026–2030 sustainability framework",
+          "url": "https://media.thereformation.com/image/upload/v1783539786/Sus_Framework_2026_eng_vefjfw.pdf"
+        },
+        {
+          "source_id": "REFSCALE",
+          "title": "RefScale methodology overview",
+          "url": "https://www.thereformation.com/sustainability/what-is-refscale.html"
+        },
+        {
+          "source_id": "CIRCULAR",
+          "title": "Circularity roadmap",
+          "url": "https://www.thereformation.com/circularity.html"
+        },
+        {
+          "source_id": "ENDINGS",
+          "title": "Happy Endings",
+          "url": "https://www.thereformation.com/happy-endings.html"
+        },
+        {
+          "source_id": "IR",
+          "title": "Reformation investor relations",
+          "url": "https://investors.thereformation.com/"
+        },
+        {
+          "source_id": "SEC",
+          "title": "Form 10-Q, quarter ended September 26, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071778/lymi-20260926.htm"
+        },
+        {
+          "source_id": "SEC_RELEASE",
+          "title": "Q3 FY2026 earnings release filed with SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071092/earningsreleaseq3fy26.htm"
+        }
+      ]
+    }
+  ],
+  "$defs": {
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "assetId": {
+      "type": "string",
+      "pattern": "^G[0-9]{2}$"
+    },
+    "evidenceType": {
+      "enum": [
+        "observed",
+        "measured",
+        "company_stated",
+        "filed",
+        "inferred",
+        "derived_guidance",
+        "scope_limit"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "evidence_type",
+        "finding",
+        "source_ids",
+        "asset_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "evidence_type": {
+          "$ref": "#/$defs/evidenceType"
+        },
+        "finding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "asset_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/assetId"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "brand",
+    "as_of_date",
+    "scope",
+    "company_profile",
+    "philosophy",
+    "timeline",
+    "operating_model",
+    "climate_and_circularity",
+    "transparency_and_claims",
+    "institutional_expression",
+    "related_guides",
+    "asset_gallery",
+    "sources"
+  ],
+  "properties": {
+    "brand": {
+      "type": "string"
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "company_profile": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "philosophy": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "year",
+          "event",
+          "source_id"
+        ],
+        "properties": {
+          "year": {
+            "type": "integer"
+          },
+          "event": {
+            "type": "string"
+          },
+          "source_id": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "additional_source_ids": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/sourceId"
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "operating_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "development_and_demand",
+        "materials_and_chemistry",
+        "worker_and_supplier_practices"
+      ],
+      "properties": {
+        "development_and_demand": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "materials_and_chemistry": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "worker_and_supplier_practices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "climate_and_circularity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "climate_position",
+        "circular_by_2030",
+        "customer_programs"
+      ],
+      "properties": {
+        "climate_position": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "circular_by_2030": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "customer_programs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "transparency_and_claims": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "refscale",
+        "corporate_reporting"
+      ],
+      "properties": {
+        "refscale": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "corporate_reporting": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "institutional_expression": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "related_guides": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "asset_gallery": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "asset_id",
+          "title",
+          "filename",
+          "panels"
+        ],
+        "properties": {
+          "asset_id": {
+            "$ref": "#/$defs/assetId"
+          },
+          "title": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "panels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "label",
+                "source_id",
+                "caption"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "source_id": {
+                  "$ref": "#/$defs/sourceId"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "title",
+          "url"
+        ],
+        "properties": {
+          "source_id": {
+            "$ref": "#/$defs/sourceId"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        }
+      }
+    }
+  }
+}
