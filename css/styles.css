@@ -88,3 +88,4 @@ dialog::backdrop { background: rgba(0,0,0,.5); }
 .local-banner a { color: #fff; }
 .local-banner code { background: #333; color: #fff; }
 .local-banner[hidden] { display: none; }
+#apiKey.env-ok::placeholder { color: #295135; font-weight: 500; }

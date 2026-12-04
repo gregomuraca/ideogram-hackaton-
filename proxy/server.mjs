@@ -31,6 +31,10 @@ http.createServer(async (req, res) => {
   try {
     if (req.method === 'OPTIONS') { res.writeHead(204, cors); return res.end(); }
     const url = new URL(req.url, 'http://x');
+    if (url.pathname === '/__status') {
+      res.writeHead(200, { ...cors, 'Content-Type': 'application/json', 'Cache-Control': 'no-store' });
+      return res.end(JSON.stringify({ proxy: true, envKey: !!ENV_KEY }));
+    }
     if (url.pathname === '/img') {
       const target = new URL(url.searchParams.get('url'));
       if (!/(^|\.)ideogram\.ai$/.test(target.hostname)) { res.writeHead(400, cors); return res.end('host not allowed'); }

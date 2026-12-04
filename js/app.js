@@ -314,7 +314,13 @@
   $('maskClear').onclick = () => MaskEditor.clear();
   $('maskApply').onclick = applyMask;
   $('maskClose').onclick = () => $('maskModal').close();
-  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') $('apiBase').value = 'http://localhost:8787';
+  const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
+  try { const saved = localStorage.getItem('lookbook.apiBase'); if (saved) $('apiBase').value = saved; } catch (_) {}
+  if (isLocal) $('apiBase').value = location.origin;
+  $('apiBase').onchange = () => { try { localStorage.setItem('lookbook.apiBase', $('apiBase').value.trim()); } catch (_) {} };
+  if (isLocal) fetch('/__status').then(r => r.json()).then(st => {
+    if (st.envKey) { $('apiKey').placeholder = 'Key loaded from .env ✓ (leave empty)'; $('apiKey').classList.add('env-ok'); }
+  }).catch(() => {});
   if (!['localhost', '127.0.0.1'].includes(location.hostname)) $('localBanner').hidden = false;
   loadBrand('reformation');
 })();
