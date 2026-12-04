@@ -119,7 +119,7 @@
     try {
       const res = await IdeogramAPI.generate({
         prompt: shotPrompt('hero'), negative_prompt: brand.negative, aspect_ratio: '4x5',
-        rendering_speed: speed(), style_type: 'REALISTIC', num_images: 4, seed: seedVal(), style_reference_images: state.styleRefs,
+        rendering_speed: speed(), style_type: 'AUTO', num_images: 4, seed: seedVal(), style_reference_images: state.styleRefs,
       });
       state.cast = await Promise.all(res.data.map((d, i) => toResult(d, { type: 'cast', label: 'Model ' + (i + 1) })));
       renderCast();
@@ -150,7 +150,7 @@
       const [p1] = state.products;
       const prompt = fill(brand.characterSheet, { MODEL: modelText(), TOP: $('mTop').value, P1: p1.desc, SHOES: $('mShoes').value });
       const res = await IdeogramAPI.generate({ prompt, negative_prompt: brand.negative, aspect_ratio: '16x9', rendering_speed: speed(),
-        style_type: 'REALISTIC', num_images: 1, seed: seedVal(), character_reference: ref });
+        style_type: 'AUTO', num_images: 1, seed: seedVal(), character_reference: ref });
       state.sheet = await toResult(res.data[0], { type: 'sheet', label: 'Character sheet' });
       renderSheet(); toast('Character sheet is now the reference for every shot.');
     } catch (e) { $('sheetGrid').innerHTML = ''; toast(e.message, true); }
@@ -179,7 +179,7 @@
       try {
         const res = await IdeogramAPI.generate({
           prompt: prefix + shotPrompt(k), negative_prompt: brand.negative, aspect_ratio: brand.shots[k].aspect,
-          rendering_speed: speed(), style_type: 'REALISTIC', num_images: 1, seed: seedVal(), character_reference: ref, style_reference_images: state.styleRefs,
+          rendering_speed: speed(), style_type: 'AUTO', num_images: 1, seed: seedVal(), character_reference: ref, style_reference_images: state.styleRefs,
         });
         const r = await toResult(res.data[0], { type: k, label: brand.shots[k].label, setting: k === 'insitu' ? $('setting').value : undefined });
         state.shots.push(r);
@@ -219,7 +219,7 @@
       const useRef = $('maskUseRef').checked && p.blob;
       const res = await IdeogramAPI.edit({
         image: await blobFor(maskTarget), mask: await MaskEditor.exportMask(), prompt: $('maskPrompt').value,
-        rendering_speed: speed(), style_type: 'REALISTIC', num_images: 1,
+        rendering_speed: speed(), style_type: 'AUTO', num_images: 1,
         style_reference_images: useRef ? [p.blob] : [],
       });
       const r = await toResult(res.data[0], { type: maskTarget.type, label: maskTarget.label + ' · ' + p.name + ' fixed', edited: true, before: fileName(maskTarget), setting: maskTarget.setting });
@@ -246,7 +246,7 @@
   }
   function recipe() {
     const data = {
-      tool: 'Lookbook Studio', brand: state.brandKey, brandProfile: brand, model_version: 'ideogram-v3', rendering_speed: speed(), style_type: 'REALISTIC', styleReferenceCount: state.styleRefs.length, created: new Date().toISOString(),
+      tool: 'Lookbook Studio', brand: state.brandKey, brandProfile: brand, model_version: 'ideogram-v3', rendering_speed: speed(), style_type: 'AUTO', styleReferenceCount: state.styleRefs.length, created: new Date().toISOString(),
       products: state.products.map(({ name, desc, url, kind }) => ({ name, desc, url, kind })),
       model: { age: $('mAge').value, ethnicity: $('mEthnicity').value, body: $('mBody').value, hair: $('mHair').value, top: $('mTop').value, shoes: $('mShoes').value },
       seed: $('seed').value, chosenModelSeed: state.model && state.model.seed, characterSheetSeed: state.sheet && state.sheet.seed, setting: $('setting').value,

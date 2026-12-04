@@ -43,7 +43,7 @@ http.createServer(async (req, res) => {
       const rel = decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname);
       const file = path.join(ROOT, rel);
       if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404, cors); return res.end('not found'); }
-      res.writeHead(200, { ...cors, 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
+      res.writeHead(200, { ...cors, 'Cache-Control': 'no-store', 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
       return res.end(fs.readFileSync(file));
     }
     const chunks = []; for await (const c of req) chunks.push(c);
