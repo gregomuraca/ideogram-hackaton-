@@ -20,7 +20,7 @@ window.BRANDS = {
       'In-situ': 'Warm plywood room with blue patterned rug, direct gaze; or LA street at golden hour, 35mm film',
     },
     defaults: {
-      model: { age: '27', ethnicity: 'mixed-race', body: 'slim build, realistic proportions', hair: 'brown', shoes: 'slim black strappy heeled sandals', top: 'a fitted heather gray cotton top, tucked in' },
+      model: { age: '27', ethnicity: 'mixed-race', body: 'slim build, realistic proportions', hair: 'brown', shoes: 'Reformation gold floral jacquard pointed-toe kitten-heel mules (style 1321049), olive-gold woven jacquard upper with a tonal floral pattern, low slim kitten heel, backless mule', top: 'a fitted heather gray cotton top, tucked in' },
       products: [
         { name: 'Cynthia High Rise Straight Long Jeans, Lanier', kind: 'bottom', url: 'https://www.thereformation.com/products/cynthia-high-rise-straight-long-jeans/1307097IER.html',
           desc: 'Reformation Cynthia high rise straight long jeans in Lanier, a mid-blue vintage wash rigid denim, five-pocket style, metal button fly, long full-length straight leg that pools slightly over the shoe' },
