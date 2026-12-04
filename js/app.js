@@ -80,6 +80,10 @@
     $('mHair').value = m.hair; $('mTop').value = m.top; $('mShoes').value = m.shoes;
     state.products = brand.defaults.products.map(p => ({ ...p, blob: null, src: null }));
     renderProducts();
+    state.products.forEach(async p => {
+      if (!p.image) return;
+      try { const r = await fetch(p.image); if (r.ok) { p.blob = await r.blob(); p.src = URL.createObjectURL(p.blob); renderProducts(); } } catch (_) {}
+    });
     $('setting').innerHTML = brand.settings.map(s => `<option>${s}</option>`).join('');
     $('shotList').innerHTML = Object.entries(brand.shots).map(([k, s]) =>
       `<label class="inline"><input type="checkbox" value="${k}" ${k !== 'back' ? 'checked' : ''}> ${s.label}</label>`).join('');
