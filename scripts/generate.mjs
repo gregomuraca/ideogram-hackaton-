@@ -38,7 +38,38 @@ const MODEL = fill(brand.model, { AGE: m.age, ETHNICITY: m.ethnicity, BODY: m.bo
 const VARS = { MODEL, TOP: m.top, SHOES: m.shoes, P1: p1.desc, P2: p2.desc, SETTING: setting };
 const styleRefs = (brand.styleRefs || []).map(f => new Blob([fs.readFileSync(path.join(ROOT, f))], { type: 'image/jpeg' }));
 
-async function generate({ prompt, aspect, characterRef }) {
+// --model 4.6 uses Ideogram 4.6 (POST /v2/image/generate/ideogram-4-6, multipart). It has no
+// negative prompt or character-reference field; reference images go in "images" (character first).
+const MODEL_VERSION = String(args.model || '3');
+const SIZES = { '4x5': '1024x1280', '16x9': '1536x864', '2x3': '1024x1536', '1x1': '1024x1024' };
+async function generate46({ prompt, aspect, characterRef }) {
+  const f = new FormData();
+  f.append('prompt', prompt + ' Avoid: ' + brand.negative + '.');
+  f.append('magic_prompt', 'off');
+  f.append('seed', String(seed));
+  f.append('num_images', '1');
+  f.append('quality', args.quality || 'high');
+  if (characterRef) {
+    f.append('images', characterRef, 'character.png');
+    styleRefs.slice(0, 3).forEach((b, i) => f.append('images', b, `style${i}.jpg`));
+    f.append('size', SIZES[aspect] || 'auto');
+  } else {
+    f.append('size', SIZES[aspect] || 'auto');
+  }
+  const r = await fetch('https://api.ideogram.ai/v2/image/generate/ideogram-4-6', { method: 'POST', headers: { 'Api-Key': KEY }, body: f });
+  const t = await r.text();
+  if (!r.ok) throw new Error(`Ideogram 4.6 ${r.status}: ${t.slice(0, 400)}`);
+  const d = JSON.parse(t).data[0];
+  const img = await fetch(d.url);
+  return { blob: new Blob([await img.arrayBuffer()], { type: 'image/png' }), seed: d.seed };
+}
+
+async function generate(o) {
+  if (MODEL_VERSION === '4.6') return generate46(o);
+  return generate3(o);
+}
+
+async function generate3({ prompt, aspect, characterRef }) {
   const f = new FormData();
   f.append('prompt', prompt);
   f.append('negative_prompt', brand.negative);
@@ -58,7 +89,7 @@ async function generate({ prompt, aspect, characterRef }) {
   return { blob: new Blob([await img.arrayBuffer()], { type: 'image/png' }), seed: d.seed };
 }
 
-const manifest = { brand: brandKey, created: new Date().toISOString(), seed, speed, setting, images: [] };
+const manifest = { model: MODEL === '4.6' ? 'ideogram-4.6' : 'ideogram-3', brand: brandKey, created: new Date().toISOString(), seed, speed, setting, images: [] };
 async function save(type, label, res, extra = {}) {
   const file = `${brandKey}_${type}.png`;
   fs.writeFileSync(path.join(OUT, file), Buffer.from(await res.blob.arrayBuffer()));
@@ -67,7 +98,7 @@ async function save(type, label, res, extra = {}) {
   console.log('saved', file);
 }
 
-console.log(`Brand ${brand.name}, seed ${seed}, ${speed}, ${styleRefs.length} style refs`);
+console.log(`Ideogram ${MODEL_VERSION}, brand ${brand.name}, seed ${seed}, ${speed}, ${styleRefs.length} style refs`);
 console.log('1/3 casting model…');
 const cast = await generate({ prompt: fill(brand.shots.hero.prompt, VARS), aspect: '4x5' });
 await save('cast', 'Cast model', cast);
