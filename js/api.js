@@ -29,7 +29,30 @@ window.IdeogramAPI = (() => {
     if (o.character_reference) f.append('character_reference_images', o.character_reference, 'character.png');
   }
 
+  // Ideogram 4.6 (v2 API): no negative_prompt, style_type or character-reference fields.
+  // References go in "images" (multipart); a mask edits the first image.
+  const model = () => (document.getElementById('modelSel') || {}).value || '4.6';
+  const QUALITY = { FLASH: 'very_low', TURBO: 'low', DEFAULT: 'medium', QUALITY: 'high' };
+  const SIZES = { '4x5': '1024x1280', '16x9': '1536x864', '2x3': '1024x1536', '1x1': '1024x1024' };
+  async function call46(o, { image, mask } = {}) {
+    const f = new FormData();
+    f.append('prompt', o.prompt + (o.negative_prompt ? ' Avoid: ' + o.negative_prompt + '.' : ''));
+    f.append('magic_prompt', 'off');
+    f.append('num_images', String(o.num_images || 1));
+    if (o.seed !== undefined && o.seed !== '') f.append('seed', String(o.seed));
+    f.append('quality', QUALITY[o.rendering_speed] || 'medium');
+    const imgs = [];
+    if (image) imgs.push(image);
+    if (o.character_reference) imgs.push(o.character_reference);
+    (o.style_reference_images || []).forEach(b => imgs.push(b));
+    imgs.slice(0, 5).forEach((b, i) => f.append('images', b, `ref${i}.png`));
+    if (mask) f.append('mask', mask, 'mask.png');
+    else f.append('size', SIZES[o.aspect_ratio] || 'auto');
+    return post('/v2/image/generate/ideogram-4-6', f);
+  }
+
   async function generate(o) {
+    if (model() === '4.6') return call46(o);
     const f = new FormData();
     addCommon(f, o);
     if (o.negative_prompt) f.append('negative_prompt', o.negative_prompt);
@@ -38,6 +61,7 @@ window.IdeogramAPI = (() => {
   }
 
   async function edit(o) {
+    if (model() === '4.6') return call46(o, { image: o.image, mask: o.mask });
     const f = new FormData();
     f.append('image', o.image, 'image.png');
     f.append('mask', o.mask, 'mask.png');

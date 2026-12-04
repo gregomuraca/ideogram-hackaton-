@@ -246,7 +246,7 @@
   }
   function recipe() {
     const data = {
-      tool: 'Lookbook Studio', brand: state.brandKey, brandProfile: brand, model_version: 'ideogram-v3', rendering_speed: speed(), style_type: 'AUTO', styleReferenceCount: state.styleRefs.length, created: new Date().toISOString(),
+      tool: 'Lookbook Studio', brand: state.brandKey, brandProfile: brand, model_version: 'ideogram-' + $('modelSel').value, rendering_speed: speed(), style_type: 'AUTO', styleReferenceCount: state.styleRefs.length, created: new Date().toISOString(),
       products: state.products.map(({ name, desc, url, kind }) => ({ name, desc, url, kind })),
       model: { age: $('mAge').value, ethnicity: $('mEthnicity').value, body: $('mBody').value, hair: $('mHair').value, top: $('mTop').value, shoes: $('mShoes').value },
       seed: $('seed').value, chosenModelSeed: state.model && state.model.seed, characterSheetSeed: state.sheet && state.sheet.seed, setting: $('setting').value,

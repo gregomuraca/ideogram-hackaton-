@@ -40,7 +40,7 @@ const styleRefs = (brand.styleRefs || []).map(f => new Blob([fs.readFileSync(pat
 
 // --model 4.6 uses Ideogram 4.6 (POST /v2/image/generate/ideogram-4-6, multipart). It has no
 // negative prompt or character-reference field; reference images go in "images" (character first).
-const MODEL_VERSION = String(args.model || '3');
+const MODEL_VERSION = String(args.model || '4.6');
 const SIZES = { '4x5': '1024x1280', '16x9': '1536x864', '2x3': '1024x1536', '1x1': '1024x1024' };
 async function generate46({ prompt, aspect, characterRef }) {
   const f = new FormData();
