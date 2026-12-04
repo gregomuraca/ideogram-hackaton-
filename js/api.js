@@ -18,7 +18,9 @@ window.IdeogramAPI = (() => {
   function addCommon(f, o) {
     f.append('prompt', o.prompt);
     if (o.rendering_speed) f.append('rendering_speed', o.rendering_speed);
-    if (o.style_type) f.append('style_type', o.style_type);
+    // Ideogram requires AUTO or GENERAL when style references are sent.
+    const hasStyle = (o.style_reference_images || []).length > 0;
+    if (o.style_type) f.append('style_type', hasStyle && !['AUTO', 'GENERAL'].includes(o.style_type) ? 'AUTO' : o.style_type);
     f.append('magic_prompt', o.magic_prompt || 'OFF');
     f.append('num_images', String(o.num_images || 1));
     if (o.seed !== undefined && o.seed !== '') f.append('seed', String(o.seed));
