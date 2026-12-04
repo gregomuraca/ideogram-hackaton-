@@ -42,16 +42,18 @@ const styleRefs = (brand.styleRefs || []).map(f => new Blob([fs.readFileSync(pat
 // negative prompt or character-reference field; reference images go in "images" (character first).
 const MODEL_VERSION = String(args.model || '4.6');
 const SIZES = { '4x5': '1024x1280', '16x9': '1536x864', '2x3': '1024x1536', '1x1': '1024x1024' };
+const productRefs = brand.defaults.products.filter(p => p.image).map(p => new Blob([fs.readFileSync(path.join(ROOT, p.image))], { type: 'image/jpeg' }));
 async function generate46({ prompt, aspect, characterRef }) {
   const f = new FormData();
-  f.append('prompt', prompt + ' Avoid: ' + brand.negative + '.');
+  f.append('prompt', prompt + ' The products must match the product reference photos exactly: same shape, color, handles, hardware and proportions. Avoid: ' + brand.negative + '.');
   f.append('magic_prompt', 'off');
   f.append('seed', String(seed));
   f.append('num_images', '1');
   f.append('quality', args.quality || 'high');
   if (characterRef) {
     f.append('images', characterRef, 'character.png');
-    styleRefs.slice(0, 3).forEach((b, i) => f.append('images', b, `style${i}.jpg`));
+    productRefs.forEach((b, i) => f.append('images', b, `product${i}.jpg`));
+    styleRefs.slice(0, 2).forEach((b, i) => f.append('images', b, `style${i}.jpg`));
     f.append('size', SIZES[aspect] || 'auto');
   } else {
     f.append('size', SIZES[aspect] || 'auto');

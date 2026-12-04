@@ -38,7 +38,7 @@ window.BRANDS = {
         { name: 'Cynthia High Rise Straight Long Jeans, Lanier', kind: 'bottom', image: 'brand/products/1307097_cynthia_jeans.jpg', url: 'https://www.thereformation.com/products/cynthia-high-rise-straight-long-jeans/1307097IER.html',
           desc: 'Reformation Cynthia high rise straight long jeans in Lanier, a mid-blue vintage wash rigid denim, five-pocket style, metal button fly, long full-length straight leg that pools slightly over the shoe' },
         { name: 'Camille Bag', kind: 'bag', image: 'brand/products/1319117_camille_bag.jpg', url: 'https://www.thereformation.com/products/camille-shoulder-bag/1319117.html',
-          desc: 'Reformation Camille bag (style 1319117) in dark chocolate brown smooth leather, a structured rounded dome bowling-bag shape with two slim rolled top handles, top zip with a small silver zip pull and a small silver padlock charm hanging from the side, medium size, held by its top handles in one hand at her side' },
+          desc: 'Reformation Camille bag (style 1319117): dark chocolate brown smooth calf leather, structured dome bowling-bag silhouette with a flat base and rounded top, about 35 cm wide and 25 cm tall, two slim rolled leather top handles meeting at small tabs, a single top zip running over the dome with a small silver zip pull, a small silver padlock charm on a short leather strap hanging from one side, no shoulder strap, no logo on the front, held by its top handles in one hand at her side' },
       ],
     },
     shots: {

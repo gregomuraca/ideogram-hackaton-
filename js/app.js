@@ -126,7 +126,7 @@
     try {
       const res = await IdeogramAPI.generate({
         prompt: shotPrompt('hero'), negative_prompt: brand.negative, aspect_ratio: '4x5',
-        rendering_speed: speed(), style_type: 'AUTO', num_images: 4, seed: seedVal(), style_reference_images: state.styleRefs,
+        rendering_speed: speed(), style_type: 'AUTO', num_images: 4, seed: seedVal(), style_reference_images: state.styleRefs, product_refs: state.products.filter(p => p.blob).map(p => p.blob),
       });
       state.cast = await Promise.all(res.data.map((d, i) => toResult(d, { type: 'cast', label: 'Model ' + (i + 1) })));
       renderCast();
@@ -186,7 +186,7 @@
       try {
         const res = await IdeogramAPI.generate({
           prompt: prefix + shotPrompt(k), negative_prompt: brand.negative, aspect_ratio: brand.shots[k].aspect,
-          rendering_speed: speed(), style_type: 'AUTO', num_images: 1, seed: seedVal(), character_reference: ref, style_reference_images: state.styleRefs,
+          rendering_speed: speed(), style_type: 'AUTO', num_images: 1, seed: seedVal(), character_reference: ref, style_reference_images: state.styleRefs, product_refs: state.products.filter(p => p.blob).map(p => p.blob),
         });
         const r = await toResult(res.data[0], { type: k, label: brand.shots[k].label, setting: k === 'insitu' ? $('setting').value : undefined });
         state.shots.push(r);
@@ -211,6 +211,8 @@
     try { await blobFor(r); } catch (e) { return toast(e.message, true); }
     maskTarget = r;
     $('maskProduct').innerHTML = state.products.map((p, i) => `<option value="${i}">${p.name}</option>`).join('');
+    const bagIdx = state.products.findIndex(p => productKind(p) === 'bag');
+    if (bagIdx >= 0) $('maskProduct').value = String(bagIdx);
     updateMaskPrompt();
     MaskEditor.open(r.src);
   }

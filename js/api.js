@@ -36,7 +36,8 @@ window.IdeogramAPI = (() => {
   const SIZES = { '4x5': '1024x1280', '16x9': '1536x864', '2x3': '1024x1536', '1x1': '1024x1024' };
   async function call46(o, { image, mask } = {}) {
     const f = new FormData();
-    f.append('prompt', o.prompt + (o.negative_prompt ? ' Avoid: ' + o.negative_prompt + '.' : ''));
+    const prodNote = (o.product_refs || []).length ? ' The products must match the product reference photos exactly: same shape, color, handles, hardware and proportions.' : '';
+    f.append('prompt', o.prompt + prodNote + (o.negative_prompt ? ' Avoid: ' + o.negative_prompt + '.' : ''));
     f.append('magic_prompt', 'off');
     f.append('num_images', String(o.num_images || 1));
     if (o.seed !== undefined && o.seed !== '') f.append('seed', String(o.seed));
@@ -44,6 +45,7 @@ window.IdeogramAPI = (() => {
     const imgs = [];
     if (image) imgs.push(image);
     if (o.character_reference) imgs.push(o.character_reference);
+    (o.product_refs || []).forEach(b => imgs.push(b));
     (o.style_reference_images || []).forEach(b => imgs.push(b));
     imgs.slice(0, 5).forEach((b, i) => f.append('images', b, `ref${i}.png`));
     if (mask) f.append('mask', mask, 'mask.png');
